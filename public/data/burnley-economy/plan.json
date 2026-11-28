@@ -16,11 +16,11 @@
    },
    {
     "file": "Burnley_Growth_work/D_policy_levers/levers.csv",
-    "sha256": "1deacd72b3f3191e65352b5e4e14a6f4803c0e5cb39af390ae0c0d717518f1ef"
+    "sha256": "f9bf2e2a04461abdeeadde6b32b09953470900de1adc12256e1a1a3607f2d171"
    },
    {
     "file": "Burnley_Growth_work/D_policy_levers/programmes.csv",
-    "sha256": "3222c2c0b71b992398f3a790af1f098177b2e93acb8a89e9fd4a667c01df17ac"
+    "sha256": "2eb5d2d02dcaa00bc4ace7708245172361907217effbf1ee824c987842731d52"
    },
    {
     "file": "Burnley_Growth_work/D_policy_levers/sources/mhclg_derelict_buildings_fund_interim_guidance_2026-10-28.txt",
@@ -28,7 +28,7 @@
    },
    {
     "file": "Burnley_Growth_Plan_2026-10.md",
-    "sha256": "9d9bbe3fcf132041aa897f7e520cc77ec4a5a96b1d289ae346acb765ce9dcc01"
+    "sha256": "8de1a06cbcbc98de3ddc4e3c5c80ee90493aa1680cfba4497cf815db70f0a535"
    },
    {
     "file": "Burnley_Growth_work/A_labour_pay/series/li01.csv",
@@ -323,11 +323,11 @@
   },
   {
    "id": "L06",
-   "lever": "Digital and automation adoption in manufacturing (Made Smarter, AMRC North West, Additive Manufacturing Forum)",
-   "who_can_pull_it": "The Growth Company and DBT; AMRC North West; LCCA",
+   "lever": "Digital, automation and AI adoption in manufacturing (Made Smarter, AMRC North West, Additive Manufacturing Forum, Robotics Adoption Hubs when sited)",
+   "who_can_pull_it": "The Growth Company and DBT; AMRC North West; LCCA; DBT for the Robotics Adoption Hubs",
    "evidence_status": "unevaluated (interim and programme reported only)",
    "timescale_to_effect": "Two years or more",
-   "burnley_reach": "Direct: eligible Burnley SMEs",
+   "burnley_reach": "Direct: eligible Burnley SMEs. Robotics Adoption Hub locations not named in any document read on 28 November 2026",
    "kind": "lever",
    "src": {
     "file": "Burnley_Growth_work/D_policy_levers/levers.csv",
@@ -754,6 +754,78 @@
    "rid": "r27"
   },
   {
+   "id": "L24",
+   "lever": "AI adoption support for Burnley's existing small firms, through business support and skills providers",
+   "who_can_pull_it": "DBT and DSIT programmes (Made Smarter's AI support, AI bootcamps); Lancashire Combined County Authority; Burnley College; University of Lancashire",
+   "evidence_status": "unevaluated",
+   "timescale_to_effect": "One to three years for adoption; productivity effects 'largely incremental' nationally (Artificial intelligence adoption research 2026, p. 6)",
+   "burnley_reach": "Indirect: no money set aside for Burnley; the national AI bootcamp pilots name Lancashire",
+   "kind": "lever",
+   "src": {
+    "file": "Burnley_Growth_work/D_policy_levers/levers.csv",
+    "key": {
+     "id": "L24"
+    },
+    "columns": [
+     "id",
+     "lever",
+     "who_can_pull_it",
+     "evidence_status",
+     "timescale_to_effect",
+     "burnley_reach"
+    ]
+   },
+   "rid": "r28"
+  },
+  {
+   "id": "L25",
+   "lever": "A route for Burnley students into the Digital and Cyber Bursary and to cyber employers at Samlesbury",
+   "who_can_pull_it": "National Cyber Force partners (Ministry of Defence, GCHQ); Lancashire Cyber Partnership; Burnley College; University of Lancashire",
+   "evidence_status": "unevaluated",
+   "timescale_to_effect": "Two to four years (course length)",
+   "burnley_reach": "Unknown until the list of colleges in the bursary is published",
+   "kind": "lever",
+   "src": {
+    "file": "Burnley_Growth_work/D_policy_levers/levers.csv",
+    "key": {
+     "id": "L25"
+    },
+    "columns": [
+     "id",
+     "lever",
+     "who_can_pull_it",
+     "evidence_status",
+     "timescale_to_effect",
+     "burnley_reach"
+    ]
+   },
+   "rid": "r29"
+  },
+  {
+   "id": "L26",
+   "lever": "Electricity network capacity for employment sites",
+   "who_can_pull_it": "SP Electricity North West (network operator); Ofgem (price control); NESO (connections reform); Burnley Borough Council and Lancashire Combined County Authority, through the operator's work with local councils",
+   "evidence_status": "no review",
+   "timescale_to_effect": "Operator schemes run over price control periods (the plan lists starts from FY26 to FY32)",
+   "burnley_reach": "Direct for any large new connection; ordinary connections already have published spare capacity at each Burnley primary substation",
+   "kind": "lever",
+   "src": {
+    "file": "Burnley_Growth_work/D_policy_levers/levers.csv",
+    "key": {
+     "id": "L26"
+    },
+    "columns": [
+     "id",
+     "lever",
+     "who_can_pull_it",
+     "evidence_status",
+     "timescale_to_effect",
+     "burnley_reach"
+    ]
+   },
+   "rid": "r30"
+  },
+  {
    "id": "P32",
    "programme": "Derelict Buildings Fund",
    "funder": "MHCLG",
@@ -793,7 +865,7 @@
      "Burnley £1.00m"
     ]
    },
-   "rid": "r28"
+   "rid": "r31"
   },
   {
    "geography_code": "E07000117",
@@ -823,7 +895,7 @@
     },
     "column": "value"
    },
-   "rid": "r29"
+   "rid": "r32"
   },
   {
    "geography_code": "E07000117",
@@ -853,7 +925,7 @@
     },
     "column": "value"
    },
-   "rid": "r30"
+   "rid": "r33"
   },
   {
    "geography_code": "E07000117",
@@ -883,7 +955,7 @@
     },
     "column": "value"
    },
-   "rid": "r31"
+   "rid": "r34"
   },
   {
    "geography_code": "E92000001",
@@ -913,7 +985,7 @@
     },
     "column": "value"
    },
-   "rid": "r32"
+   "rid": "r35"
   },
   {
    "geography_code": "E92000001",
@@ -943,7 +1015,7 @@
     },
     "column": "value"
    },
-   "rid": "r33"
+   "rid": "r36"
   },
   {
    "geography_code": "E92000001",
@@ -973,7 +1045,7 @@
     },
     "column": "value"
    },
-   "rid": "r34"
+   "rid": "r37"
   },
   {
    "geography_code": "E07000117",
@@ -1003,7 +1075,7 @@
     },
     "column": "value"
    },
-   "rid": "r35"
+   "rid": "r38"
   },
   {
    "geography_code": "E07000117",
@@ -1033,7 +1105,7 @@
     },
     "column": "value"
    },
-   "rid": "r36"
+   "rid": "r39"
   },
   {
    "geography_code": "E07000117",
@@ -1063,7 +1135,7 @@
     },
     "column": "value"
    },
-   "rid": "r37"
+   "rid": "r40"
   },
   {
    "geography_code": "E92000001",
@@ -1093,7 +1165,7 @@
     },
     "column": "value"
    },
-   "rid": "r38"
+   "rid": "r41"
   },
   {
    "geography_code": "E92000001",
@@ -1123,7 +1195,7 @@
     },
     "column": "value"
    },
-   "rid": "r39"
+   "rid": "r42"
   },
   {
    "geography_code": "E07000117",
@@ -1153,7 +1225,7 @@
     },
     "column": "value"
    },
-   "rid": "r40"
+   "rid": "r43"
   },
   {
    "geography_code": "E07000117",
@@ -1183,7 +1255,7 @@
     },
     "column": "value"
    },
-   "rid": "r41"
+   "rid": "r44"
   },
   {
    "geography_code": "E92000001",
@@ -1213,7 +1285,7 @@
     },
     "column": "value"
    },
-   "rid": "r42"
+   "rid": "r45"
   },
   {
    "geography_code": "E92000001",
@@ -1243,7 +1315,7 @@
     },
     "column": "value"
    },
-   "rid": "r43"
+   "rid": "r46"
   }
  ],
  "derived": [
@@ -1255,9 +1327,9 @@
    "unit": "%",
    "arithmetic": "mean(17.4388349515, 26.4053577188, 26.5883719188)",
    "inputs": [
-    "r29",
-    "r30",
-    "r31"
+    "r32",
+    "r33",
+    "r34"
    ],
    "note": "A mean of three published single year rates, not an ONS pooled estimate"
   },
@@ -1269,9 +1341,9 @@
    "unit": "%",
    "arithmetic": "mean(21.2916013228, 20.9111940232, 20.4919374865)",
    "inputs": [
-    "r32",
-    "r33",
-    "r34"
+    "r35",
+    "r36",
+    "r37"
    ],
    "note": "A mean of three published single year rates, not an ONS pooled estimate"
   },
@@ -1283,12 +1355,12 @@
    "unit": "percentage points",
    "arithmetic": "mean(17.4388349515, 26.4053577188, 26.5883719188) minus mean(21.2916013228, 20.9111940232, 20.4919374865)",
    "inputs": [
-    "r29",
-    "r30",
-    "r31",
     "r32",
     "r33",
-    "r34"
+    "r34",
+    "r35",
+    "r36",
+    "r37"
    ],
    "note": ""
   },
@@ -1300,13 +1372,13 @@
    "unit": "residents",
    "arithmetic": "(mean(17.4388349515, 26.4053577188, 26.5883719188) minus mean(21.2916013228, 20.9111940232, 20.4919374865)) / 100 * 61010",
    "inputs": [
-    "r29",
-    "r30",
-    "r31",
     "r32",
     "r33",
     "r34",
-    "r35"
+    "r35",
+    "r36",
+    "r37",
+    "r38"
    ],
    "note": "The target's range is a third to a half of this figure"
   },
@@ -1318,10 +1390,10 @@
    "unit": "%",
    "arithmetic": "(110 + 115) / (400 + 345) * 100",
    "inputs": [
-    "r36",
-    "r37",
+    "r39",
     "r40",
-    "r41"
+    "r43",
+    "r44"
    ],
    "note": "Counts summed across the two cohorts, each from the edition that carries its five year figure"
   },
@@ -1333,10 +1405,10 @@
    "unit": "%",
    "arithmetic": "(124660 + 112230) / (325355 + 299115) * 100",
    "inputs": [
-    "r38",
-    "r39",
+    "r41",
     "r42",
-    "r43"
+    "r45",
+    "r46"
    ],
    "note": ""
   },
@@ -1348,14 +1420,14 @@
    "unit": "percentage points",
    "arithmetic": "(124660 + 112230) / (325355 + 299115) * 100 minus (110 + 115) / (400 + 345) * 100",
    "inputs": [
-    "r36",
-    "r37",
-    "r38",
     "r39",
     "r40",
     "r41",
     "r42",
-    "r43"
+    "r43",
+    "r44",
+    "r45",
+    "r46"
    ],
    "note": "The target is a gap of 4 points or fewer for the 2030 and 2031 cohorts together, about half of this figure"
   }
