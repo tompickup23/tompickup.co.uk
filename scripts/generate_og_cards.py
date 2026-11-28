@@ -332,6 +332,7 @@ HEADLINE_CARDS = [
     dict(slug="burnley-businesses-register-and-survival", eyebrow="Burnley  ·  Economy"),
     dict(slug="burnley-economy-not-unemployment", eyebrow="Burnley  ·  Economy"),
     dict(slug="burnley-ketamine-prevention-video", eyebrow="Burnley  ·  Health"),
+    dict(slug="burnley-padiham-economic-future-film", eyebrow="Burnley  ·  Economy"),
     dict(slug="combined-authority-spending-scrutiny-video", eyebrow="Lancashire  ·  Public debates"),
     dict(slug="debenhams-jobs-return-to-burnley", eyebrow="Burnley  ·  Jobs"),
     dict(slug="lancashire-flag-policy-video", eyebrow="Lancashire  ·  Public debates"),
