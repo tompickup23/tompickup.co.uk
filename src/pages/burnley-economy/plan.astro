@@ -9,6 +9,8 @@ const c = contract('plan');
 const objectives = (c.$meta as unknown as { objectives: { title: string; text: string }[] }).objectives;
 const targets = (c.rows as unknown as Record<string, string>[]).filter((r) => r.kind === 'target');
 const levers = (c.rows as unknown as Record<string, string>[]).filter((r) => r.kind === 'lever');
+// Funded items: money allocated by name to Burnley, worded only from the funder's own guidance (Reports decision of 28 November 2026).
+const funds = (c.rows as unknown as Record<string, string>[]).filter((r) => r.kind === 'fund');
 ---
 
 <EconomyPage
@@ -50,8 +52,20 @@ const levers = (c.rows as unknown as Record<string, string>[]).filter((r) => r.k
         <tbody>{levers.map((l) => <tr><th scope="row">{l.lever}</th><td>{l.who_can_pull_it}</td><td>{l.evidence_status}</td><td>{l.timescale_to_effect}</td><td>{l.burnley_reach}</td></tr>)}</tbody>
       </table>
     </div>
-    <p class="note">Source: {c.$meta.citation}. Data: <a href={csvUrl('plan')} download>CSV</a> · <a href={jsonUrl('plan')}>JSON</a>.</p>
   </section>
+
+  {funds.length > 0 && <section aria-labelledby="f-title">
+    <h2 id="f-title">Money already allocated to Burnley</h2>
+    <ul class="funds">
+      {funds.map((f) => <li class="fund">
+        <h3>{f.programme}</h3>
+        <p>{f.page_text}</p>
+        <p class="note">Source: {f.source_line}</p>
+      </li>)}
+    </ul>
+  </section>}
+
+  <p class="note">Source: {c.$meta.citation}. Data: <a href={csvUrl('plan')} download>CSV</a> · <a href={jsonUrl('plan')}>JSON</a>.</p>
 </EconomyPage>
 
 <style>
@@ -67,5 +81,9 @@ const levers = (c.rows as unknown as Record<string, string>[]).filter((r) => r.k
   .target dl .wide { grid-column: 1 / -1; }
   .target dt { color: var(--muted); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
   .target dd { margin: 0; font-size: 0.9375rem; line-height: 1.5; }
+  .funds { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .fund { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .fund h3 { margin: 0 0 6px !important; }
+  .fund p { margin: 0 0 8px; }
   @media (max-width: 600px) { .target dl { grid-template-columns: 1fr; } }
 </style>

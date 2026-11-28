@@ -2,7 +2,7 @@
 title: "Burnley's businesses: a steady base, and new firms that struggle to last"
 ogImage: "/images/share/burnley-businesses-register-and-survival.png"
 date: 2026-10-25T23:09:56Z
-updated: 2026-11-27
+updated: 2026-11-28
 description: "The official figures on Burnley's businesses: how long new firms last, how many companies are active, the largest employers registered here, and the town's shops and premises."
 seoTitle: "Burnley's businesses: survival, size and premises"
 seoDescription: "Burnley's businesses in official figures: new firms less likely to last five years than anywhere nearby, a steady, mostly small base, and shops worth less."
@@ -115,6 +115,8 @@ The two addresses raise the share in every sector. In accommodation and food the
 Most of Burnley's companies are small. Of the 4,759 outside the two postcodes, 1,385 file micro entity accounts and 1,472 small company accounts. Four file medium sized accounts and 100 file full or group accounts. Most of the rest have filed no accounts yet or file as dormant.<sup class="cite"><a href="#source-2">2</a></sup>
 
 Some companies registered here are large employers. Their latest accounts filed by July 2026 give an average headcount, counting staff wherever they work, not only in Burnley. The largest are Nuestra Familia Restaurants (1,119), 0404 Investments (491), Burnley Football and Athletic Company (408), Crow Wood Leisure (408), James Hargreaves (Plumbers' Merchants) (376) and What More UK (289).
+
+*Update, 28 November 2026.* The headcounts above are as first published, from accounts filed by July 2026. Some of these companies have filed newer accounts since. The [largest filers panel](/burnley-economy/business/#lf-title) gives the newest headcounts, each checked against the company's own filed accounts on 28 November 2026.
 
 Some of the town's largest employers are not in these numbers. Companies registered outside the borough are not counted, even where their plant is in Burnley. Public bodies such as the hospital trust and the council are not companies.
 

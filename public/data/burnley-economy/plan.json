@@ -5,7 +5,7 @@
   "page": "/burnley-economy/plan/",
   "measures": [],
   "publisher": "Burnley targeted growth plan, part B",
-  "table": "Burnley_Growth_Plan_2026-10.md sections 1, 2.2 and 4; workstream D levers.csv",
+  "table": "Burnley_Growth_Plan_2026-10.md sections 1, 2.2 and 4; workstream D levers.csv; funded items from workstream D programmes.csv",
   "edition": "evidence document of October 2026; T2 rebased on three year means, 27 November 2026; T5 reset as a gap to England, 28 November 2026",
   "access_date": "2026-11-28",
   "citation": "Burnley targeted growth plan, part B, October 2026",
@@ -19,8 +19,16 @@
     "sha256": "1deacd72b3f3191e65352b5e4e14a6f4803c0e5cb39af390ae0c0d717518f1ef"
    },
    {
+    "file": "Burnley_Growth_work/D_policy_levers/programmes.csv",
+    "sha256": "3222c2c0b71b992398f3a790af1f098177b2e93acb8a89e9fd4a667c01df17ac"
+   },
+   {
+    "file": "Burnley_Growth_work/D_policy_levers/sources/mhclg_derelict_buildings_fund_interim_guidance_2026-10-28.txt",
+    "sha256": "d98e8cbe0cb6ec876e10cccd9d4cab74aac7060f5f23c0781ddb12b217676b23"
+   },
+   {
     "file": "Burnley_Growth_Plan_2026-10.md",
-    "sha256": "8ec09262aad21420303a1a81f2d480a09dc09e0e39658cb16847256fa9a6a329"
+    "sha256": "9d9bbe3fcf132041aa897f7e520cc77ec4a5a96b1d289ae346acb765ce9dcc01"
    },
    {
     "file": "Burnley_Growth_work/A_labour_pay/series/li01.csv",
@@ -36,7 +44,7 @@
    }
   ],
   "vintage": "targets set on the baselines of October 2026, except T2, which uses the mean of the three yearly readings to June 2026, and T5, which uses the 2019 and 2020 birth cohorts together",
-  "caveat": "Levers are listed with their evidence status. A nil employment weight means no measured effect on jobs, not no effect.",
+  "caveat": "Levers are listed with their evidence status. A nil employment weight means no measured effect on jobs, not no effect. Funded items are money allocated by name to Burnley, quoted from the funder's own guidance.",
   "next_release": "reviewed after the November 2026 releases",
   "generated": "2026-11-28",
   "builder": "Burnley_Growth_work/H_collection/scripts/build_contracts.py",
@@ -746,6 +754,48 @@
    "rid": "r27"
   },
   {
+   "id": "P32",
+   "programme": "Derelict Buildings Fund",
+   "funder": "MHCLG",
+   "owner_or_recipient": "Burnley Borough Council",
+   "amount_as_published": "£1.00m (Burnley); £125 million across 60 local authorities",
+   "period": "Announced at the Budget, 28 October 2026; funding profiles to follow",
+   "status_as_reported": "Allocated; interim guidance only, \"Further guidance, to be published later this year, will set out funding profiles, detailed project selection requirements and delivery arrangements\"; capital and revenue; runs 2026 to 2030",
+   "source": "MHCLG (2026a)",
+   "source_locator": "sources/mhclg_derelict_buildings_fund_interim_guidance_2026-10-28.txt, Annex A; https://www.gov.uk/government/publications/derelict-buildings-fund-interim-guidance (Accessed 14 November 2026)",
+   "kind": "fund",
+   "page_text": "Burnley Borough Council is allocated £1.00m from the Derelict Buildings Fund (Annex A). The fund aims to \"bring prominent long term vacant or derelict buildings back into productive community or commercial use\". It shares £125 million among 60 councils. The money is \"capital and revenue funding\". The fund \"will run from 2026 to 2030\". The guidance does not name any building. The council chooses, with local people involved. More guidance is due on \"funding profiles, detailed project selection requirements and delivery arrangements\".",
+   "source_line": "MHCLG (2026) Derelict Buildings Fund: interim guidance, published 28 October 2026, Annex A and sections 1, 2 and 6. Available at: https://www.gov.uk/government/publications/derelict-buildings-fund-interim-guidance (Accessed 14 November 2026).",
+   "src": {
+    "file": "Burnley_Growth_work/D_policy_levers/programmes.csv",
+    "key": {
+     "id": "P32"
+    },
+    "columns": [
+     "id",
+     "programme",
+     "funder",
+     "owner_or_recipient",
+     "amount_as_published",
+     "period",
+     "status_as_reported",
+     "source",
+     "source_locator"
+    ],
+    "quote_source": "Burnley_Growth_work/D_policy_levers/sources/mhclg_derelict_buildings_fund_interim_guidance_2026-10-28.txt",
+    "quotes": [
+     "bring prominent long term vacant or derelict buildings back into productive community or commercial use",
+     "capital and revenue funding",
+     "will run from 2026 to 2030",
+     "funding profiles, detailed project selection requirements and delivery arrangements"
+    ],
+    "locators": [
+     "Burnley £1.00m"
+    ]
+   },
+   "rid": "r28"
+  },
+  {
    "geography_code": "E07000117",
    "geography_name": "Burnley",
    "geography_type": "local authority district",
@@ -773,7 +823,7 @@
     },
     "column": "value"
    },
-   "rid": "r28"
+   "rid": "r29"
   },
   {
    "geography_code": "E07000117",
@@ -803,7 +853,7 @@
     },
     "column": "value"
    },
-   "rid": "r29"
+   "rid": "r30"
   },
   {
    "geography_code": "E07000117",
@@ -833,7 +883,7 @@
     },
     "column": "value"
    },
-   "rid": "r30"
+   "rid": "r31"
   },
   {
    "geography_code": "E92000001",
@@ -863,7 +913,7 @@
     },
     "column": "value"
    },
-   "rid": "r31"
+   "rid": "r32"
   },
   {
    "geography_code": "E92000001",
@@ -893,7 +943,7 @@
     },
     "column": "value"
    },
-   "rid": "r32"
+   "rid": "r33"
   },
   {
    "geography_code": "E92000001",
@@ -923,7 +973,7 @@
     },
     "column": "value"
    },
-   "rid": "r33"
+   "rid": "r34"
   },
   {
    "geography_code": "E07000117",
@@ -953,7 +1003,7 @@
     },
     "column": "value"
    },
-   "rid": "r34"
+   "rid": "r35"
   },
   {
    "geography_code": "E07000117",
@@ -983,7 +1033,7 @@
     },
     "column": "value"
    },
-   "rid": "r35"
+   "rid": "r36"
   },
   {
    "geography_code": "E07000117",
@@ -1013,7 +1063,7 @@
     },
     "column": "value"
    },
-   "rid": "r36"
+   "rid": "r37"
   },
   {
    "geography_code": "E92000001",
@@ -1043,7 +1093,7 @@
     },
     "column": "value"
    },
-   "rid": "r37"
+   "rid": "r38"
   },
   {
    "geography_code": "E92000001",
@@ -1073,7 +1123,7 @@
     },
     "column": "value"
    },
-   "rid": "r38"
+   "rid": "r39"
   },
   {
    "geography_code": "E07000117",
@@ -1103,7 +1153,7 @@
     },
     "column": "value"
    },
-   "rid": "r39"
+   "rid": "r40"
   },
   {
    "geography_code": "E07000117",
@@ -1133,7 +1183,7 @@
     },
     "column": "value"
    },
-   "rid": "r40"
+   "rid": "r41"
   },
   {
    "geography_code": "E92000001",
@@ -1163,7 +1213,7 @@
     },
     "column": "value"
    },
-   "rid": "r41"
+   "rid": "r42"
   },
   {
    "geography_code": "E92000001",
@@ -1193,7 +1243,7 @@
     },
     "column": "value"
    },
-   "rid": "r42"
+   "rid": "r43"
   }
  ],
  "derived": [
@@ -1205,9 +1255,9 @@
    "unit": "%",
    "arithmetic": "mean(17.4388349515, 26.4053577188, 26.5883719188)",
    "inputs": [
-    "r28",
     "r29",
-    "r30"
+    "r30",
+    "r31"
    ],
    "note": "A mean of three published single year rates, not an ONS pooled estimate"
   },
@@ -1219,9 +1269,9 @@
    "unit": "%",
    "arithmetic": "mean(21.2916013228, 20.9111940232, 20.4919374865)",
    "inputs": [
-    "r31",
     "r32",
-    "r33"
+    "r33",
+    "r34"
    ],
    "note": "A mean of three published single year rates, not an ONS pooled estimate"
   },
@@ -1233,12 +1283,12 @@
    "unit": "percentage points",
    "arithmetic": "mean(17.4388349515, 26.4053577188, 26.5883719188) minus mean(21.2916013228, 20.9111940232, 20.4919374865)",
    "inputs": [
-    "r28",
     "r29",
     "r30",
     "r31",
     "r32",
-    "r33"
+    "r33",
+    "r34"
    ],
    "note": ""
   },
@@ -1250,13 +1300,13 @@
    "unit": "residents",
    "arithmetic": "(mean(17.4388349515, 26.4053577188, 26.5883719188) minus mean(21.2916013228, 20.9111940232, 20.4919374865)) / 100 * 61010",
    "inputs": [
-    "r28",
     "r29",
     "r30",
     "r31",
     "r32",
     "r33",
-    "r34"
+    "r34",
+    "r35"
    ],
    "note": "The target's range is a third to a half of this figure"
   },
@@ -1268,10 +1318,10 @@
    "unit": "%",
    "arithmetic": "(110 + 115) / (400 + 345) * 100",
    "inputs": [
-    "r35",
     "r36",
-    "r39",
-    "r40"
+    "r37",
+    "r40",
+    "r41"
    ],
    "note": "Counts summed across the two cohorts, each from the edition that carries its five year figure"
   },
@@ -1283,10 +1333,10 @@
    "unit": "%",
    "arithmetic": "(124660 + 112230) / (325355 + 299115) * 100",
    "inputs": [
-    "r37",
     "r38",
-    "r41",
-    "r42"
+    "r39",
+    "r42",
+    "r43"
    ],
    "note": ""
   },
@@ -1298,14 +1348,14 @@
    "unit": "percentage points",
    "arithmetic": "(124660 + 112230) / (325355 + 299115) * 100 minus (110 + 115) / (400 + 345) * 100",
    "inputs": [
-    "r35",
     "r36",
     "r37",
     "r38",
     "r39",
     "r40",
     "r41",
-    "r42"
+    "r42",
+    "r43"
    ],
    "note": "The target is a gap of 4 points or fewer for the 2030 and 2031 cohorts together, about half of this figure"
   }
