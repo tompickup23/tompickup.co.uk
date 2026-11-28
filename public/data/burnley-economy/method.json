@@ -16,7 +16,7 @@
    },
    {
     "file": "Burnley_Growth_work/H_collection/revision_log.csv",
-    "sha256": "fe5933abe2a0bbcaad778fd5da3327b314dc32548200e4f0594aaebf563262ae"
+    "sha256": "05be720eb1918aab7ecb6984d580343ce26209bf2e51b830dd79ddea69fb2a76"
    }
   ],
   "vintage": "",
@@ -437,7 +437,7 @@
   },
   {
    "file": "Burnley_Growth_work/E_risk_register/risk_register.csv",
-   "sha256": "9f040ea6828d878fd36b3d823e8c54e89114f630dfa2e3274dedf3528bd8c6c1"
+   "sha256": "5628b671f59c1136141284ed1a5270974219bc331cac1d6282b7e1e7da530644"
   },
   {
    "file": "Burnley_Growth_work/H_collection/ch_postcode_check.csv",
@@ -1246,6 +1246,20 @@
    "change": "One funded item added to the held plan page: the Derelict Buildings Fund allocation to Burnley Borough Council, worded only from the government's interim guidance. The page stays held.",
    "reason": "Money allocated by name to Burnley for a use inside the plan's town centre objective. The county wide Good Growth Funds pot is left off: it is conditional and has no Burnley share.",
    "source": "MHCLG (2026) Derelict Buildings Fund: interim guidance, published 28 October 2026, Annex A; D_policy_levers/programmes.csv P32; log/2026-11-28_launch_decisions.md; check_contracts.py PASS"
+  },
+  {
+   "date": "2026-11-28",
+   "panel": "risk-register",
+   "change": "Two rows added from the new sites and infrastructure work: employment land running short on evidence from 2014 and 2016 (amber, 9) and grid capacity for large new electricity demand (green, 6). The two technology rows gain new national evidence on firms' use of AI and on the robotics adoption hubs. No existing score changed.",
+   "reason": "The plan gained a sites and infrastructure section and a technology section on 28 November 2026; the rows were scored by the workstream that read the sources and accepted at integration.",
+   "source": "log/2026-11-28_chapters_integration.md; J_sites_infrastructure/SECOND_READ.md; I_technology/SECOND_READ.md; E_risk_register/second_read_results.csv (69 of 69)"
+  },
+  {
+   "date": "2026-11-28",
+   "panel": "plan",
+   "change": "Three levers added to the held plan page: AI adoption support for existing small firms, a route for Burnley students into the cyber bursary and Samlesbury employers, and electricity network capacity for employment sites. The manufacturing adoption lever now names the robotics adoption hubs. The page stays held.",
+   "reason": "Sections 3A and 6A of the plan, added 28 November 2026.",
+   "source": "log/2026-11-28_chapters_integration.md; D_policy_levers/levers.csv L06, L24, L25, L26; check_contracts.py PASS"
   }
  ],
  "derived": []

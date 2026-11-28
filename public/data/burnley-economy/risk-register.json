@@ -21,7 +21,7 @@
   "sources": [
    {
     "file": "Burnley_Growth_work/E_risk_register/risk_register.csv",
-    "sha256": "9f040ea6828d878fd36b3d823e8c54e89114f630dfa2e3274dedf3528bd8c6c1"
+    "sha256": "5628b671f59c1136141284ed1a5270974219bc331cac1d6282b7e1e7da530644"
    }
   ],
   "vintage": "each row's latest indicator reading, dated in the row",
@@ -221,7 +221,7 @@
    "likelihood": 3,
    "impact": 2,
    "score": 6,
-   "trend": "not assessable",
+   "trend": "not assessable locally; rising nationally",
    "owner": "Lancashire Combined County Authority (Adult Skills Fund); Skills England",
    "horizon": "2 to 10 years",
    "evidence_grade": "M",
@@ -1044,6 +1044,94 @@
     ]
    },
    "rid": "r22"
+  },
+  {
+   "id": "R25",
+   "title": "Grid capacity for large new electricity demand",
+   "category": "place and infrastructure",
+   "objective_at_risk": "employment; resilience",
+   "indicator": "Firm demand headroom at Padiham GSP; Appendix G materiality headroom at Padiham; firm headroom at Burnley and Padiham BSPs",
+   "indicator_latest_value": "Padiham GSP minus 252.31 MVA; materiality headroom 0 MW; Burnley BSP 66.47 MW; Padiham BSP 22.63 MW",
+   "indicator_date": "22 October 2026",
+   "indicator_geography": "Padiham GSP (in Burnley borough) and the substations it serves",
+   "likelihood": 2,
+   "impact": 3,
+   "score": 6,
+   "trend": "not assessable",
+   "owner": "SP Electricity North West; NESO; Ofgem",
+   "horizon": "5 years",
+   "evidence_grade": "B",
+   "review_due": "When the heat map's Appendix G table is updated after Connections Reform (expected Q1 2027)",
+   "band": "green",
+   "src": {
+    "file": "Burnley_Growth_work/E_risk_register/risk_register.csv",
+    "key": {
+     "id": "R25"
+    },
+    "columns": [
+     "id",
+     "title",
+     "category",
+     "objective_at_risk",
+     "indicator",
+     "indicator_latest_value",
+     "indicator_date",
+     "indicator_geography",
+     "likelihood",
+     "impact",
+     "score",
+     "trend",
+     "owner",
+     "horizon",
+     "evidence_grade",
+     "review_due"
+    ]
+   },
+   "rid": "r23"
+  },
+  {
+   "id": "R26",
+   "title": "Employment land runs short on old evidence",
+   "category": "place and infrastructure",
+   "objective_at_risk": "employment; pay",
+   "indicator": "Allocated employment land remaining, and yearly completions",
+   "indicator_latest_value": "25.87 ha remaining of 32.83 ha; 0.66 ha completed in 2024/25",
+   "indicator_date": "30 November 2025 (remaining); 2024/25 (completions)",
+   "indicator_geography": "Burnley borough (E07000117), the eleven EMP1 sites",
+   "likelihood": 3,
+   "impact": 3,
+   "score": 9,
+   "trend": "stable",
+   "owner": "Burnley Borough Council (local planning authority)",
+   "horizon": "5 years",
+   "evidence_grade": "B",
+   "review_due": "Each January, with the monitoring report",
+   "band": "amber",
+   "src": {
+    "file": "Burnley_Growth_work/E_risk_register/risk_register.csv",
+    "key": {
+     "id": "R26"
+    },
+    "columns": [
+     "id",
+     "title",
+     "category",
+     "objective_at_risk",
+     "indicator",
+     "indicator_latest_value",
+     "indicator_date",
+     "indicator_geography",
+     "likelihood",
+     "impact",
+     "score",
+     "trend",
+     "owner",
+     "horizon",
+     "evidence_grade",
+     "review_due"
+    ]
+   },
+   "rid": "r24"
   }
  ],
  "derived": [
@@ -1278,12 +1366,32 @@
    "note": ""
   },
   {
+   "id": "score_R25",
+   "label": "R25 likelihood times impact",
+   "value": 6,
+   "decimals": 0,
+   "unit": "score",
+   "arithmetic": "2 * 3",
+   "inputs": [],
+   "note": ""
+  },
+  {
+   "id": "score_R26",
+   "label": "R26 likelihood times impact",
+   "value": 9,
+   "decimals": 0,
+   "unit": "score",
+   "arithmetic": "3 * 3",
+   "inputs": [],
+   "note": ""
+  },
+  {
    "id": "rows_shown",
    "label": "Register rows shown",
-   "value": 23,
+   "value": 25,
    "decimals": 0,
    "unit": "rows",
-   "arithmetic": "count(16, 12, 9, 9, 6, 20, 10, 16, 12, 10, 12, 9, 10, 12, 12, 12, 4, 8, 6, 6, 8, 6, 4)",
+   "arithmetic": "count(16, 12, 9, 9, 6, 20, 10, 16, 12, 10, 12, 9, 10, 12, 12, 12, 4, 8, 6, 6, 8, 6, 4, 6, 9)",
    "inputs": [
     "r0",
     "r1",
@@ -1307,7 +1415,9 @@
     "r19",
     "r20",
     "r21",
-    "r22"
+    "r22",
+    "r23",
+    "r24"
    ],
    "note": ""
   },
@@ -1328,10 +1438,10 @@
   {
    "id": "rows_amber",
    "label": "Rows in the amber band",
-   "value": 14,
+   "value": 15,
    "decimals": 0,
    "unit": "rows",
-   "arithmetic": "count(12, 9, 9, 10, 12, 10, 12, 9, 10, 12, 12, 12, 8, 8)",
+   "arithmetic": "count(12, 9, 9, 10, 12, 10, 12, 9, 10, 12, 12, 12, 8, 8, 9)",
    "inputs": [
     "r1",
     "r2",
@@ -1346,24 +1456,26 @@
     "r14",
     "r15",
     "r17",
-    "r20"
+    "r20",
+    "r24"
    ],
    "note": ""
   },
   {
    "id": "rows_green",
    "label": "Rows in the green band",
-   "value": 6,
+   "value": 7,
    "decimals": 0,
    "unit": "rows",
-   "arithmetic": "count(6, 4, 6, 6, 6, 4)",
+   "arithmetic": "count(6, 4, 6, 6, 6, 4, 6)",
    "inputs": [
     "r4",
     "r16",
     "r18",
     "r19",
     "r21",
-    "r22"
+    "r22",
+    "r23"
    ],
    "note": ""
   }
