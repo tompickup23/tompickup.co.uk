@@ -6,8 +6,8 @@
   "measures": [],
   "publisher": "this collection",
   "table": "contracts and their sources",
-  "edition": "contracts of 2026-11-27",
-  "access_date": "2026-11-27",
+  "edition": "contracts of 2026-11-28",
+  "access_date": "2026-11-28",
   "citation": "this collection",
   "sources": [
    {
@@ -16,13 +16,13 @@
    },
    {
     "file": "Burnley_Growth_work/H_collection/revision_log.csv",
-    "sha256": "44ddb2f0948e3384b497875de4ba195f5531be7a99f7fc1b8d497f124bd57229"
+    "sha256": "fe5933abe2a0bbcaad778fd5da3327b314dc32548200e4f0594aaebf563262ae"
    }
   ],
   "vintage": "",
   "caveat": "Every panel's file carries the SHA-256 of each file it was built from; each official source row carries the SHA-256 of the file downloaded from the publisher.",
   "next_release": "",
-  "generated": "2026-11-27",
+  "generated": "2026-11-28",
   "builder": "Burnley_Growth_work/H_collection/scripts/build_contracts.py",
   "methodologyVersion": "1.0",
   "rules": "No person is named. Companies are named only in the largest filers panel, from their own filed accounts. No estimate is shown as fact. Derived figures carry their arithmetic."
@@ -413,7 +413,7 @@
   },
   {
    "file": "Burnley_Growth_work/B_business_sectors/largest_companies.csv",
-   "sha256": "e4e26ae591e0b8967bd336cddfdfe94b97a22628fcc43e5b72a93d225fa7dfee"
+   "sha256": "6498ebd9f36e7853a002bd4cce747237e9d3da6f13953e2a2c34e791d6be7c4e"
   },
   {
    "file": "Burnley_Growth_work/B_business_sectors/premises.csv",
@@ -437,7 +437,7 @@
   },
   {
    "file": "Burnley_Growth_work/E_risk_register/risk_register.csv",
-   "sha256": "1c2a436b1ccbfaf01bc669dac4fa58abfc1bcb8d7e833ab3e5afb9a10402257f"
+   "sha256": "9f040ea6828d878fd36b3d823e8c54e89114f630dfa2e3274dedf3528bd8c6c1"
   },
   {
    "file": "Burnley_Growth_work/H_collection/ch_postcode_check.csv",
@@ -445,7 +445,7 @@
   },
   {
    "file": "Burnley_Growth_work/H_collection/named_companies_check.csv",
-   "sha256": "ea5f0750b825fb11c66f83685d691ed2103b766e6b3058e09c283d11746ed659"
+   "sha256": "04102d3c5a3d897c4ec60f1ac860d0d48cf4aa9512a7d743079658705fc473d1"
   }
  ],
  "official_sources": [
@@ -1211,6 +1211,41 @@
    "change": "No value changed. The edition, table reference, hash and access date now point to the 2025 edition. The tile stays on 2024.",
    "reason": "A count and a density from different years do not belong on one tile, and no mid-2025 population aged 16 to 64 is held, so a 2025 density is not computed.",
    "source": "ONS (2026) Business demography, UK: 2025, reference tables, published 19 November 2026; build_contracts.py; check_contracts.py PASS; LI01 mid-2024"
+  },
+  {
+   "date": "2026-11-28",
+   "panel": "bu-largest-filers",
+   "change": "Headcounts for the named companies were rechecked against the newest accounts each has filed. Fifteen companies have newer accounts and their figures and year ends are updated. The same companies are named as before.",
+   "reason": "Company accounts are filed through the year, so the figures on the page had fallen behind the register. The business article keeps the figures it quoted when written, from accounts filed by July 2026.",
+   "source": "H_collection/named_companies_check.csv; B_business_sectors/accounts_check_2026-11-28.csv; B_business_sectors/largest_companies_2026-10_edition.csv; check_contracts.py PASS"
+  },
+  {
+   "date": "2026-11-28",
+   "panel": "risk-register",
+   "change": "The evidence for the output and business survival risks now quotes the new editions of the productivity and business demography figures, with the earlier editions beside them. No score or trend changed.",
+   "reason": "ONS revised subregional productivity on 24 November 2026 and published the 2025 business demography edition on 19 November 2026. Whether either score should change is a decision not yet taken.",
+   "source": "log/2026-11-28_part_a_risk_revisions.md; E_risk_register/second_read_results.csv"
+  },
+  {
+   "date": "2026-11-28",
+   "panel": "risk-register",
+   "change": "The decision on the output and business survival scores was taken: both stay as they were, each to be reviewed at the next release of its own figure. The employer dependence risk is now dated to the company file it was worked out from, accounts filed by July 2026. No score, trend or figure changed.",
+   "reason": "The output figure did not change in this release, and two survival readings on small rounded counts are not a trend. The employer dependence figure predates the recheck of company accounts, so it now says which file it comes from.",
+   "source": "log/2026-11-28_launch_decisions.md; E_risk_register/second_read_results.csv"
+  },
+  {
+   "date": "2026-11-28",
+   "panel": "bu-largest-filers",
+   "change": "The panel's dates now say when the named companies' headcounts were checked, 28 November 2026, against accounts filed by 24 November 2026, and that the smaller companies in the bands were not rechecked. No value changed.",
+   "reason": "The dates still described the check of 25 October 2026.",
+   "source": "log/2026-11-28_companies_refresh.md section 4; H_collection/named_companies_check.csv; check_contracts.py PASS"
+  },
+  {
+   "date": "2026-11-28",
+   "panel": "plan",
+   "change": "One funded item added to the held plan page: the Derelict Buildings Fund allocation to Burnley Borough Council, worded only from the government's interim guidance. The page stays held.",
+   "reason": "Money allocated by name to Burnley for a use inside the plan's town centre objective. The county wide Good Growth Funds pot is left off: it is conditional and has no Burnley share.",
+   "source": "MHCLG (2026) Derelict Buildings Fund: interim guidance, published 28 October 2026, Annex A; D_policy_levers/programmes.csv P32; log/2026-11-28_launch_decisions.md; check_contracts.py PASS"
   }
  ],
  "derived": []
