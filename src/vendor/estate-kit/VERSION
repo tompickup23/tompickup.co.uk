@@ -1,8 +1,9 @@
-part base
-version 0.4.0
-commit adc03f173ce3d4cf485229a2eacf89a4da16dc77
+parts base
+version 0.7.0
+tag v0.7.0
+commit 7ae8efb83c2254994066d3f2ca7a8aaff32b4338
 repository tompickup23/estate-kit
-vendored 2026-11-11 by scripts/vendor-base.mjs
+vendored 2026-12-16 by scripts/vendor.mjs
 
 sha256 be26db4fd6ed95f5594242ba1bd9d7cf164e6a9aa6833529828530dc817afb77 base/DataTable.astro
 sha256 f7aaff1af7a214fe6e569d1f5b23c3fa79679833288030c8c12ecd6dcdcf57ae base/Empty.astro
@@ -29,3 +30,4 @@ sha256 57e4479b08de69b8a088ba5dc4bcd9ccad7093f190a952853fb2ecfb12998d16 base/tra
 sha256 744bacd20012abb4e2c61ec215d4f3e717fe51711151f77a979550c7f3763cf3 base/type.css
 sha256 2b72f18f7d461d86c3af4bff4983d76a328bebc56608c3a3e0a15ad978e4b470 base/verify-vendor.mjs
 sha256 dbbc5e768c77a4e509ec18cb19bef06ad2eefe08ad235138cbdfda9637bcdd8d base/vt.mjs
+sha256 fcb458b6f0ad1ee367081cca2341110fd0cfd59fc2db9271e284bf520d597daf verify-vendor.mjs
