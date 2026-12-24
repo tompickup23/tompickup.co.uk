@@ -6,6 +6,17 @@
 import { imprint as imp } from '../../data/imprint';
 import { CONTACT_EMAIL } from '../../config';
 import page from '../../data/lancashire-voice/prototype.html?raw';
+import { selfHostFonts } from '../../lib/self-host-fonts';
+// Only the weights the prototype uses, served from this site.
+import '@fontsource/big-shoulders-display/latin-800';
+import '@fontsource/big-shoulders-display/latin-900';
+import '@fontsource/public-sans/latin-400.css';
+import '@fontsource/public-sans/latin-500.css';
+import '@fontsource/public-sans/latin-600.css';
+import '@fontsource/public-sans/latin-700.css';
+import '@fontsource/source-code-pro/latin-400.css';
+import '@fontsource/source-code-pro/latin-500.css';
+import '@fontsource/source-code-pro/latin-600.css';
 // Young Lancashire Voice hands a motion over as four numbers after the # (#ylv=s.n.a.m).
 // The parts live in one file, read by both pages; the generated page above is untouched.
 import motions from '../../data/young-lancashire-voice/motions.json';
@@ -17,8 +28,12 @@ const description = 'A clickable prototype of a resident engagement platform for
 const imprintLine = imp.show
   ? `Promoted by ${imp.promoter} on behalf of ${imp.onBehalfOf}, both at ${imp.address}${imp.party ? `, and by ${imp.party}` : ''}.`
   : '';
+// The council's survey closed on the date the template gives, so its sentence goes into the past tense.
+const surveyOpen = "If you want to have your say on the county council's real budget, its own survey is open until 2 December 2026";
+if (!page.includes(surveyOpen)) throw new Error('lancashire-voice: survey sentence not found; update or drop the surveyOpen replace()');
 // The feedback link uses the site's one contact address (src/config.ts).
-const body = page
+const body = selfHostFonts(page)
+  .replace(surveyOpen, "The county council's own survey on its real budget was open until 2 December 2026")
   .replaceAll('__CONTACT_EMAIL__', CONTACT_EMAIL)
   .replace(/<title>[\s\S]*?<\/title>/, '')
   .replace(
