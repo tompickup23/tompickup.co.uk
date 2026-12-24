@@ -93,6 +93,9 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+          # From v4 the action drops dotfiles unless told otherwise, which would take
+          # /.well-known/security.txt off the live site.
+          include-hidden-files: true
 
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
