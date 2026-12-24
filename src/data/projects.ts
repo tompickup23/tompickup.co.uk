@@ -89,7 +89,7 @@ export const ON_THIS_SITE: Project[] = [
     href: '/lancashire-voice/',
     accent: '#5e7fa8',
     title: 'Lancashire Voice',
-    desc: 'A clickable prototype of a resident engagement platform for Lancashire. Not a council service. What you enter is not collected; page visits are counted, without cookies.',
+    desc: 'A clickable prototype of a resident engagement platform for Lancashire. Not a council service; nothing you enter is collected.',
     inFooter: false,
   },
   {
