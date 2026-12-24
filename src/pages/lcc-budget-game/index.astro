@@ -5,6 +5,15 @@
 import { imprint as imp } from '../../data/imprint';
 import { personRef } from '../../data/person';
 import game from '../../data/lcc-budget-game/game.html?raw';
+import { selfHostFonts } from '../../lib/self-host-fonts';
+// Only the weights the game uses, served from this site.
+import '@fontsource/big-shoulders-display/latin-800';
+import '@fontsource/big-shoulders-display/latin-900';
+import '@fontsource/public-sans/latin-400.css';
+import '@fontsource/public-sans/latin-600.css';
+import '@fontsource/public-sans/latin-700.css';
+import '@fontsource/source-code-pro/latin-400.css';
+import '@fontsource/source-code-pro/latin-600.css';
 
 const title = 'Lancashire Budget Challenge';
 // The browser tab and search result carry the site name, as every Layout page does.
@@ -39,7 +48,7 @@ const editionLine =
   'Edition of 25 October 2026. Figures come from two council reports: Budget 2026/27 (Full Council, 26 February 2026) and the Quarter 1 2026/27 financial monitoring report (Cabinet, 3 September 2026). The next edition follows the Quarter 2 report.';
 const banner = '<div class="test">Working version. Figures update as the budget model is built. <span id="runid"></span></div>';
 if (!game.includes(banner)) throw new Error('lcc-budget-game: development banner not found; update the edition line replace()');
-const body = game
+const body = selfHostFonts(game)
   .replace(/<title>[\s\S]*?<\/title>/, '')
   .replace(banner, `<div class="test edition">${editionLine} <span id="runid" hidden></span></div>`)
   .replace(
