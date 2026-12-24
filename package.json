@@ -16,19 +16,19 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.7",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "@fontsource/big-shoulders-display": "^5.3.0",
-    "@fontsource/public-sans": "^5.3.0",
-    "@fontsource/source-code-pro": "^5.3.1",
-    "@fontsource/source-sans-3": "^5.3.1",
-    "@fontsource/source-serif-4": "^5.3.1",
-    "astro": "^7.4.7",
-    "three": "^0.160.0"
+    "@astrojs/markdown-satteri": "^0.5.1",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource/big-shoulders-display": "^5.3.1",
+    "@fontsource/public-sans": "^5.3.1",
+    "@fontsource/source-code-pro": "^5.3.2",
+    "@fontsource/source-sans-3": "^5.3.2",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "astro": "^7.5.3",
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@resvg/resvg-js": "2.6.2",
-    "satori": "0.63.2"
+    "satori": "0.67.1"
   }
 }
