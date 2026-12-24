@@ -2,9 +2,9 @@
 title: "The year the pause handed back to Lancashire's councils"
 ogImage: "/images/share/lgr-delay-year-did-not-exist.png"
 date: 2026-10-03T23:28:30+01:00
-updated: 2026-10-04
-description: "The Government paused Lancashire's reorganisation on 7 September and set no new date. Seven councils, the county among them, had budgeted to stop existing in March 2028. All fifteen must now plan for 2028/29, a year the July timetable gave to their successors."
-seoDescription: "Lancashire's reorganisation was paused on 7 September with no new date. All fifteen councils must now plan for 2028/29, a year meant for their successors."
+updated: 2026-12-24
+description: "The Government paused Lancashire's reorganisation on 7 September, and on 29 October withdrew its decision and set vesting day for 1 April 2029. Seven councils, the county among them, had budgeted to stop existing in March 2028. All fifteen must now plan for 2028/29, a year the July timetable gave to their successors."
+seoDescription: "Lancashire's reorganisation was paused, then the decision withdrawn, with vesting day now 1 April 2029. All fifteen councils must plan for 2028/29."
 category: "Lancashire"
 subcategory: "Local government reorganisation"
 tags: ["lancashire", "lgr", "local-government-reorganisation", "council-finance", "procurement"]
@@ -16,7 +16,7 @@ draft: false
 
 West Lancashire Borough Council forecasts a gap of £2.5M in 2027/28 and £1.3M in 2028/29. It holds usable revenue reserves of £2.0M. Its Quarter 1 report, published on 24 September, says it plainly: "The use of £3.791m of reserves is not viable."
 
-The first of those years was always West Lancashire's to close. The second was not. Like the other fourteen Lancashire councils, it was due to be abolished on 31 March 2028, and its 2028/29 gap would have passed to one of four new unitary authorities. Then on 7 September the Government paused the decision, told councils to "cease work" on it, and gave no new date. Four weeks on, the review has not reported. On 1 October the county council's Cabinet authorised a protective judicial review claim, to be filed by 16 October if the Government does not confirm that the July decision has been withdrawn. The Cabinet report puts its cost at about £5,000 if the court stays it. The only timetable on the record is a remark the minister made to leaders on a call. Lancaster's leader reported it to her council on 23 September: shadow elections "would now be in May 2028". That would make the new councils' first day 1 April 2029, and 2028/29 a year the existing councils must budget for themselves.
+The first of those years was always West Lancashire's to close. The second was not. Like the other fourteen Lancashire councils, it was due to be abolished on 31 March 2028, and its 2028/29 gap would have passed to one of four new unitary authorities. Then on 7 September the Government paused the decision, told councils to "cease work" on it, and gave no new date. Four weeks on, the review has not reported. On 1 October the county council's Cabinet authorised protective legal proceedings. The only timetable on the record is a remark the minister made to leaders on a call. Lancaster's leader reported it to her council on 23 September: shadow elections "would now be in May 2028". That would make the new councils' first day 1 April 2029, and 2028/29 a year the existing councils must budget for themselves.
 
 <div class="viz-panel">
 <div class="viz-label">West Lancashire: the gap in each year against what it holds</div>
@@ -110,6 +110,10 @@ Whichever basis you hold, the money already spent stays spent, and every council
 The Government can reduce most of this with a date, a rule and one piece of guidance. A date, or even a range of dates, would let every council choose its 2027/28 horizon and its contract terms. A rule on which costs it will reimburse, and whether the £900,000 it has already paid per new authority must be returned if no authority is created, would let finance officers close their accounts. Guidance that a Government-caused change of date counts as unforeseeable under the Procurement Act would take the legal risk out of extending contracts.
 
 Until the Government gives them, all fifteen councils are budgeting for a year, 2028/29, that the July timetable gave to their successors.
+
+> **Postscript, 29 October 2026.** The Government has now withdrawn the July decision for Lancashire. The minister told Parliament that every option and proposal for the county remains under consideration, that areas will know the outcome "in that February to March period", and that the timetable is "elections to new councils in May 2028 followed by vesting day on 1 April 2029". That is the one-year slip this article described, word for word. So 2028/29 is no longer a scenario. On the Government's own timetable it is a year the existing councils must budget for themselves: the county council's £17.3M gap in that year, West Lancashire's gap against its reserves, and the first year after the schools deficit override ends on 31 March 2028. Half of the transition support promised for each new council in July will be paid now, "not contingent on the outcome of the review". Which councils follow, and so whose savings figures a year's slip defers, is still open.
+>
+> Sources: Ministry of Housing, Communities and Local Government, written statement HCWS432, 29 October 2026; Hansard, House of Commons, 29 October 2026, volume 792, column 467.
 
 <div class="viz-callout">
 <strong>Check the figures.</strong> The working paper, its rules, data, sources and the script that rebuilds every table are deposited at <a href="https://doi.org/10.5281/zenodo.23127077">doi.org/10.5281/zenodo.23127077</a> (CC BY 4.0). Every number in this article is registered there and checked against the data by <code>tools/check_paper.py</code>.

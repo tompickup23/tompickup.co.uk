@@ -1,6 +1,7 @@
 ---
 title: "Young Lancashire Voice: a council meeting you can sit in"
 date: 2026-11-14T08:00:00Z
+updated: 2026-12-24
 description: "A prototype for young people: take a seat in the county council chamber, move your own motion and vote on it. A whole class can now run the meeting on one screen. The idea came from a Burnley resident."
 seoTitle: "Young Lancashire Voice: a virtual council meeting"
 seoDescription: "A free prototype for young people: sit in the county council chamber, move a motion and vote. Now with a class meeting on one screen. Not a council service."
@@ -17,7 +18,7 @@ featured: false
 draft: false
 ---
 
-[Young Lancashire Voice](/young-lancashire-voice/) is a prototype I have built for young people. You take a seat in the county council chamber, sit through a short meeting, move a motion of your own and see it put to the vote. It runs in a browser, on a phone or a computer. It asks for no name and no account, and nothing you do in it is collected, stored or sent.
+[Young Lancashire Voice](/young-lancashire-voice/) is a prototype I have built for young people. You take a seat in the county council chamber, sit through a short meeting, move a motion of your own and see it put to the vote. It runs in a browser, on a phone or a computer. It asks for no name and no account, and what you choose in it is not collected, stored or sent. The site counts page visits, without cookies.
 
 The idea of a virtual council meeting was not mine. It came from Wayne Walsh, who lives in Burnley, and I am grateful to him for it. The design, the wording and any mistakes are mine.
 

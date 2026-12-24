@@ -97,7 +97,7 @@ export const ON_THIS_SITE: Project[] = [
     href: '/young-lancashire-voice/',
     accent: '#2f5d50',
     title: 'Young Lancashire Voice',
-    desc: 'A prototype for young people: take a seat in the county council chamber, bring your own motion and put it to Lancashire. Not a council service; nothing is collected.',
+    desc: 'A prototype for young people: take a seat in the county council chamber, bring your own motion and put it to Lancashire. Not a council service. What you choose is not collected; page visits are counted, without cookies.',
     inFooter: false,
   },
   {
@@ -105,7 +105,7 @@ export const ON_THIS_SITE: Project[] = [
     href: '/budget-council/',
     accent: '#1f4e5a',
     title: 'Budget Council',
-    desc: 'A prototype training simulator for councillors: prepare for and sit through Lancashire County Council’s Budget Meeting, from either side of the chamber, using the 2026/27 papers and amendments. Nothing is collected.',
+    desc: 'A prototype training simulator for councillors: prepare for and sit through Lancashire County Council’s Budget Meeting, from either side of the chamber, using the 2026/27 papers and amendments. What you choose is not collected; page visits are counted, without cookies.',
     inFooter: false,
   },
   {
@@ -113,7 +113,7 @@ export const ON_THIS_SITE: Project[] = [
     href: '/budget-council/burnley/',
     accent: '#8e2f2c',
     title: 'Burnley Budget Council',
-    desc: 'A prototype training simulator for councillors: rehearse Burnley Borough Council’s 2027/28 Budget Meeting under the council’s own rules, where a coalition with 19 of 45 seats has to pass its Budget. Nothing is collected.',
+    desc: 'A prototype training simulator for councillors: rehearse Burnley Borough Council’s 2027/28 Budget Meeting under the council’s own rules, where a coalition with 19 of 45 seats has to pass its Budget. What you choose is not collected; page visits are counted, without cookies.',
     inFooter: false,
   },
 ];

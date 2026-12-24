@@ -1,9 +1,10 @@
 ---
 title: "Where Your Council Tax Goes in Burnley"
 date: 2026-10-21T09:00:00
-description: "Most Burnley homes pay £1,693.54 a year in council tax. Here is who gets it, what it pays for, and how to have your say on next year's county council budget."
+updated: 2026-12-24
+description: "Most Burnley homes pay £1,693.54 a year in council tax. Here is who gets it, what it pays for, and the gap in next year's county council budget."
 seoTitle: "Where your council tax goes in Burnley, 2026/27"
-seoDescription: "A Burnley Band A bill is £1,693.54. 71p of every pound goes to the county council. See where it goes, then have your say on the 2027/28 budget."
+seoDescription: "A Burnley Band A bill is £1,693.54. 71p of every pound goes to the county council. See where it goes, and the gap in the 2027/28 budget."
 image: "/images/where-your-council-tax-goes-burnley.png"
 imageAlt: "A pie chart titled 'Of every pound you pay', split 71p county council, 14p Burnley Council, 11p police and 4p fire."
 ogImage: "/images/share/where-your-council-tax-goes-burnley.png"
@@ -33,7 +34,7 @@ sources:
     url: "https://www.lancashire.gov.uk/council/finance/planning-the-councils-budget/"
 data:
   links:
-    - label: "Have your say: Lancashire County Council budget survey, closes 2 December 2026"
+    - label: "Lancashire County Council: planning the council's budget, 2027/28"
       url: "https://www.lancashire.gov.uk/council/finance/planning-the-councils-budget/"
     - label: "Try balancing the budget: Lancashire Budget Challenge"
       url: "https://tompickup.co.uk/lcc-budget-game/"
@@ -42,7 +43,7 @@ featured: false
 draft: false
 ---
 
-Lancashire County Council is asking residents what matters most in next year's budget. The survey is open until **2 December 2026**. Before you answer it, here is where the council tax you pay now actually goes, from a home in Burnley.
+In October 2026 Lancashire County Council asked residents what matters most in next year's budget. Here is where the council tax you pay now actually goes, from a home in Burnley.
 
 <div class="viz-info">
 The short film below covers the same ground in under two minutes. Its voiceover is a synthetic voice, including the lines spoken for me.
@@ -143,9 +144,3 @@ The county council puts it this way:
 The consultation sets out the scale of it: "Even if council tax increased by the maximum amount currently permitted (4.99%), the council would still need to identify around £79 million of savings and efficiencies to balance next year's budget."<sup class="cite"><a href="#source-10">10</a></sup>
 
 You can try it yourself. The [Lancashire Budget Challenge](/lcc-budget-game/) starts with **no council tax rise**, so the whole gap is on the table, and lets you choose between council tax, spending and reserves.
-
-<div class="viz-cta">
-<div class="viz-cta-title">Have your say by 2 December 2026</div>
-<div class="viz-cta-sub">Lancashire County Council's budget survey for 2027/28.</div>
-<a class="viz-cta-btn" href="https://www.lancashire.gov.uk/council/finance/planning-the-councils-budget/">Take the survey</a>
-</div>

@@ -1,7 +1,7 @@
 ---
 title: "The Padiham Job: what the game does and who it could help"
 date: 2026-11-11T21:30:00Z
-updated: 2026-11-14
+updated: 2026-12-24
 description: "A free game on the real streets of Padiham. What you can do in it, and how a parent, teacher or travel trainer can now set a practice route for someone to walk."
 seoTitle: "The Padiham Job: features, benefits and uses"
 seoDescription: "A free browser game on Padiham's real streets: jobs, history plaques, litter picking, and practice routes a parent or teacher can set for a learner."
@@ -35,7 +35,7 @@ When they open the link, the game changes. They start at the first spot. They ar
 
 A route can include a bus ride: add a spot at the stop where they get on, and another near the stop where they get off.
 
-The link holds the spots on the map and nothing else. It carries no name and no words, and nothing about the person walking it is stored or sent.
+The link holds the spots on the map and nothing else. It carries no name and no words. The count of walks is kept on the walker's own device and is not sent.
 
 ### Or pick a trip from a list
 

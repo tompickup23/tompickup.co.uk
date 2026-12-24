@@ -184,7 +184,7 @@ const META_JSON = JSON.stringify({ BASELINE, METRICS, LCC_BUDGET, LCC_PER_CAPITA
 
 <Layout
   title="Lancashire's withdrawn four-council plan | Tom Pickup"
-  description="The plan for four new Lancashire councils, withdrawn on 29 October 2026 while a national review continues, with an independent assessment of what each option would save or cost."
+  description="The plan for four new Lancashire councils, withdrawn on 29 October 2026, with an independent assessment of what each option would save or cost."
 >
   <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', ...PAPER_SCHEMA })} />
   <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', ...DATASET_SCHEMA })} />
@@ -199,7 +199,7 @@ const META_JSON = JSON.stringify({ BASELINE, METRICS, LCC_BUDGET, LCC_PER_CAPITA
       <h2 id="lgr-status-heading">Decision withdrawn</h2>
       <p>On 29 October 2026 the government withdrew its decision of 16 July 2026 for Lancashire, Blackburn with Darwen and Blackpool. It withdrew the July decisions for eight other areas the same day. The review it began on 7 September continues. Its letter to council leaders says that "all options and proposals in your area will remain under consideration as part of the review".</p>
       <p>The May 2027 elections go ahead to the existing councils. For areas in the review, elections to new councils are now set for May 2028, with vesting day on 1 April 2029.</p>
-      <p>The map, dates and scenarios below show the four-council plan chosen on 16 July 2026. It is no longer the government's decision. The working-paper section is a separate, independent assessment.</p>
+      <p>The council areas, dates and scenarios below show the four-council plan chosen on 16 July 2026. It is no longer the government's decision. The working-paper section is a separate, independent assessment.</p>
       <p><a href="https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders">Read the government's letter of 29 October 2026</a> (the attachment <cite>Local government reorganisation: withdrawn letter to 9 areas</cite>: options on page 2, timetable on page 3) and <a href="https://www.gov.uk/government/news/review-of-local-government-reorganisation-launched">the review announcement of 7 September</a>. Status note checked 4 November 2026.</p>
       <p>What the delay itself costs, council by council and channel by channel, is the subject of a second working paper, <a href="https://doi.org/10.5281/zenodo.23127077"><em>Waiting for Vesting Day</em></a> (3 October 2026), and of the article <a href="/news/lgr-delay-year-did-not-exist/">The year the pause handed back to Lancashire’s councils</a>.</p>
     </aside>
@@ -210,7 +210,7 @@ const META_JSON = JSON.stringify({ BASELINE, METRICS, LCC_BUDGET, LCC_PER_CAPITA
       <p class="doge-sub">
         On 16 July 2026 the government announced its decision: Lancashire's 15 councils would be abolished and
         replaced by <strong>four new unitary authorities</strong> from April 2028. It would have been the biggest change to
-        local government here in more than 50 years. This is what was decided, the proposed map, and the financial
+        local government here in more than 50 years. This is what was decided, the councils each new area would have joined, and the financial
         state of the county at the time, with every figure traceable to a published source.
       </p>
     </header>
@@ -262,7 +262,7 @@ const META_JSON = JSON.stringify({ BASELINE, METRICS, LCC_BUDGET, LCC_PER_CAPITA
       </p>
     </section>
 
-    <!-- The new map -->
+    <!-- The four new councils -->
     <section class="doge-section">
       <h2 class="doge-h2">The four new unitary councils</h2>
       <p class="doge-note">Each new unitary is built from existing districts and boroughs, as set out in the government's decision.</p>
@@ -620,7 +620,7 @@ const META_JSON = JSON.stringify({ BASELINE, METRICS, LCC_BUDGET, LCC_PER_CAPITA
         <p class="doge-note" style="font-size:0.8125rem;">
           Mapping caveats, stated plainly: the figures in this section are the <strong>county council's</strong>
           own award notices. The searchable explorer linked above now covers all fourteen councils plus the
-          police, fire and ambulance services, the NHS and the other public bodies on the property map;
+          police, fire and ambulance services, the NHS and other public bodies;
           {C.contractsBeyondVesting.noEndDate} notices
           carry no end date, so the £{fmt(Math.round(C.contractsBeyondVesting.straddleValue_m))}m straddling figure is a floor;
           and Contracts Finder values are self-reported at award, not final spend.

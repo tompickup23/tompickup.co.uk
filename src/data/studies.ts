@@ -17,6 +17,17 @@ export interface Study {
 
 export const STUDIES: Study[] = [
   {
+    doi: '10.5281/zenodo.24208546',
+    title: 'The Financial Case for Local Government Reorganisation in Lancashire: A Transparent Component Model of Four Proposals and Two Single-Council Forms, with a Postscript on the 2026 Decisions',
+    date: '2026-11-13',
+    version: '3.2',
+    summary:
+      'Lancashire’s fifteen councils put forward five competing proposals in November 2025 to replace the two-tier system with between two and five unitary councils. The paper sets out a fully disclosed model of the recurring structural costs and savings of each configuration, built from the councils’ own outturn returns and published pay, contracts, unit-cost and population data, and reports the specifications not chosen beside the central case. Version 3.2 adds two single-council forms that no council proposed: one new council for the whole area, and the county council continuing with its twelve districts.',
+    interest:
+      'The author is a Lancashire County Council Cabinet member; the county council proposed two unitaries and would carry on under one of the two single-council forms.',
+    article: { href: '/lgr/#paper', label: 'The withdrawn plan for Lancashire’s new councils' },
+  },
+  {
     doi: '10.5281/zenodo.23138011',
     title: 'A reproducible audit of a cumulative zone of theoretical visibility with open data: Scout Moor II and Calderdale Energy Park',
     date: '2026-10-04',
@@ -48,16 +59,5 @@ export const STUDIES: Study[] = [
     interest:
       'The author chairs the Edward Stocks Massey Bequest Fund Joint Advisory Committee. The paper is personal research and claims no endorsement by the committee, the trustees or either council.',
     article: { href: '/stocks-massey/', label: 'Stocks Massey: a legacy for Burnley' },
-  },
-  {
-    doi: '10.5281/zenodo.23016761',
-    title: 'The Financial Case for Local Government Reorganisation in Lancashire: A Transparent Component Model of Five Structural Proposals, with a Postscript on the 2026 Decisions',
-    date: '2026-09-28',
-    version: '3.1',
-    summary:
-      'Lancashire’s fifteen councils put forward five competing proposals in November 2025 to replace the two-tier system with between two and five unitary councils. The paper sets out a fully disclosed model of the recurring structural costs and savings of each configuration, built from the councils’ own outturn returns and published pay, contracts, unit-cost and population data, and reports the specifications not chosen beside the central case.',
-    interest:
-      'The author is a Lancashire County Council Cabinet member; the county council proposed two unitaries.',
-    article: { href: '/lgr/#paper', label: 'The paused plan for Lancashire’s new councils' },
   },
 ];

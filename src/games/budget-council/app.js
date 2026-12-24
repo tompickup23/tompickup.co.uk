@@ -280,7 +280,7 @@ export function mount({ data, content, ui }) {
         <h3>Where the idea came from</h3>
         <p>The idea of a virtual council meeting came from Wayne Walsh, who lives in Burnley. The design, the wording and any mistakes are Tom Pickup's.</p>
         <h3>Your information</h3>
-        <p>There are no accounts and no text boxes. Nothing is stored or sent. The link to a meeting holds its number, the side and whether it is a training session.</p>
+        <p>There are no accounts and no text boxes. What you choose is not stored or sent. The site counts page visits with Cloudflare Web Analytics, which sets no cookies. The link to a meeting holds its number, the side and whether it is a training session.</p>
         <h3>Sources</h3>
         <ul class="bc-sources">${Object.entries(sources).filter(([k]) => !k.startsWith('_')).map(([, x]) => `<li>${esc(x.text)}${x.url ? ` Available at: <a href="${esc(x.url)}">${esc(x.url.replace(/^https?:\/\//, '').split('/')[0])}</a>.` : ''}</li>`).join('')}</ul>
         ${backRow()}
