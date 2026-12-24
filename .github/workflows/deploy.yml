@@ -104,7 +104,7 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   # After Pages has the new build. The key file is already served from public/
   # (6db086fa92a744fdae08491a16603960.txt). continue-on-error: a failed ping must
