@@ -2,6 +2,7 @@
 title: "Burnley's economy: ill health, lower pay and fewer jobs than England"
 ogImage: "/images/share/burnley-economy-not-unemployment.png"
 date: 2026-10-26T10:10:06Z
+updated: 2026-12-24
 description: "Burnley's economy from the official figures: more residents out of work through ill health, lower pay in local jobs and fewer jobs per resident. Unemployment is close to England's."
 seoTitle: "Burnley's economy: ill health, lower pay and fewer jobs"
 seoDescription: "Burnley's economy in official figures: unemployment close to England's, more people out of work through ill health, lower pay and fewer jobs."
@@ -145,7 +146,7 @@ Employment among residents is growing in step with the country. HMRC's payroll d
 
 ## New businesses
 
-Of the businesses born in Burnley in 2019, 27.5% were still trading five years later. For England the figure is 38.3%.<sup class="cite"><a href="#source-7">7</a></sup> This comes from the ONS's 2024 tables. The 2025 edition is due on 19 November 2026, and this line will be updated then. Burnley's businesses are covered in more detail in [a separate article](/news/burnley-businesses-register-and-survival/).
+Of the businesses born in Burnley in 2019, 27.5% were still trading five years later. For England the figure is 38.3%.<sup class="cite"><a href="#source-7">7</a></sup> This comes from the ONS's 2024 tables. The ONS released the [2025 edition](https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable) on 19 November 2026. [A separate article](/news/burnley-businesses-register-and-survival/) covers it, and Burnley's businesses in more detail.
 
 ---
 

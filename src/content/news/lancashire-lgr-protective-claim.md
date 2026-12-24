@@ -2,8 +2,8 @@
 title: "Why Lancashire's Cabinet kept the door open to a legal challenge"
 ogImage: "/images/share/lancashire-lgr-protective-claim.png"
 date: 2026-10-04T15:56:11+01:00
-description: "On 1 October the county Cabinet authorised a protective judicial review claim over the July decision to replace Lancashire's councils with four unitaries, to be filed by 16 October unless the Government confirms that decision has been withdrawn. What was decided, why, and the full item on video."
-seoDescription: "On 1 October the county Cabinet authorised a protective judicial review claim over the July decision on Lancashire's councils. What was decided, and why."
+description: "What Lancashire County Council's Cabinet decided on 1 October 2026 about the Government's July decision to replace the county's councils with four unitaries, the reasons its report gave, and the full item on video."
+seoDescription: "What the county Cabinet decided on 1 October 2026 about the July decision on Lancashire's councils, the reasons its report gave, and the item on video."
 category: "Lancashire"
 subcategory: "Local government reorganisation"
 tags: ["lancashire", "lgr", "local-government-reorganisation", "cabinet", "video"]

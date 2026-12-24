@@ -3,17 +3,19 @@
 ## Overview
 Personal website and portfolio for Tom Pickup. Central hub linking all projects.
 
-**Stack**: Astro 7.4 (static output; `package-lock.json` pins 7.4.4; Node.js >=22.23.4) | no runtime server
+**Stack**: Astro 7.4 (static output; `package-lock.json` pins 7.4.7; Node.js >=22.23.4) | no runtime server
 **Hosting**: GitHub Pages serves the live domain from this repo.
 **Deploying**: Automatic from `main` through GitHub Actions since 10 September 2026
 (`.github/workflows/deploy.yml`). Every push to `main` builds, runs the guards and the
-house-style gate, and publishes with `GITHUB_TOKEN`. Merging to main is deploying; work on
+house-style gate, and publishes with `GITHUB_TOKEN`, except a push that changes only root `*.md` files or
+`docs/` (`paths-ignore`). Merging to main is deploying; work on
 a branch. Six green deploy runs on 25 and 26 October 2026. Check recent runs with
 `gh run list --workflow deploy.yml`. The old `tompickup23/tompickup23.github.io` mirror
 and the `/publish-tompickup` rsync flow (and its expired cross-repo PAT) are superseded.
 **Automation**: 3 GitHub Actions (deploy on push to main; data-etl, manual only since 28 Sep 2026; observatory-schemas)
 **Branch**: main
-**Handover**: newest under `docs/` is `docs/LGR-HANDOVER.md`. The 3 November 2026 audit
+**Handover**: newest under `docs/` is `docs/COUNCIL-SIMULATOR-KIT.md` (15 November 2026); the newest named handover is
+`docs/PADIHAM-GAME-HANDOVER.md` (12 November); `docs/LGR-HANDOVER.md` dates from 22 July. The 3 November 2026 audit
 cites `docs/FIGURE-REVIEW-2026-09-28.md`; that file is not in the repository (do not create it).
 
 ## Key Patterns
@@ -24,7 +26,8 @@ cites `docs/FIGURE-REVIEW-2026-09-28.md`; that file is not in the repository (do
 - Article share cards are 1200x630 and never carry Tom's portrait (a named individual and a headline
   statistic never share an asset). Cards come from `scripts/generate_og_cards.py`; set `ogImage` in the
   article. `scripts/guard-share-cards.mjs` (postbuild) fails the build on a wrong size or the portrait card.
-  The portrait card `public/og-image.jpg` is for the homepage and about page only
+  The portrait card `public/og-image.jpg` is the default for pages that set no card of their own
+  (`src/data/seo.ts`); no article may use it
 - The shared base layer (11 Nov 2026) is a vendored copy of the Estate Kit's `base/` at
   `src/vendor/estate-kit/base/`, with its kit commit and file hashes in `src/vendor/estate-kit/VERSION`.
   It supplies type sizes, numerals, the record face (Source Code Pro, class `ek-meta`), links, focus,
@@ -95,7 +98,8 @@ and `scripts/guard-unreferenced.mjs` fails the build if an unlinked file under
 - All data processing in ETL pipeline, not in request handlers
 
 ## Related Projects
-Fifteen projects listed in `src/data/projects.ts` since 13 November 2026, Young Lancashire Voice added (a noindex prototype beside Lancashire Voice; the two pass a motion as four numbers after the #, parts in `src/data/young-lancashire-voice/motions.json`) (and twelve public tompickup23 GitHub
+Nineteen projects listed in `src/data/projects.ts` since 15 November 2026, when the two Budget Council
+simulators joined the two budget games. Young Lancashire Voice was added on 13 November (a noindex prototype beside Lancashire Voice; the two pass a motion as four numbers after the #, parts in `src/data/young-lancashire-voice/motions.json`) (and twelve public tompickup23 GitHub
 repositories as of 3 November 2026). This site is the portfolio hub.
 
 ## Cross-repo lessons (5 Jul 2026)

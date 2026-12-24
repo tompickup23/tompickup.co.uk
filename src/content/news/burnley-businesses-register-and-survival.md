@@ -5,7 +5,7 @@ date: 2026-10-25T23:09:56Z
 updated: 2026-11-28
 description: "The official figures on Burnley's businesses: how long new firms last, how many companies are active, the largest employers registered here, and the town's shops and premises."
 seoTitle: "Burnley's businesses: survival, size and premises"
-seoDescription: "Burnley's businesses in official figures: new firms less likely to last five years than anywhere nearby, a steady, mostly small base, and shops worth less."
+seoDescription: "Burnley's businesses in official figures: new firms less likely to last five years than in England, a steady, mostly small base, and shops worth less."
 category: "Burnley"
 subcategory: "Economy"
 tags: ["burnley", "economy", "business", "data", "burnley-economy"]
