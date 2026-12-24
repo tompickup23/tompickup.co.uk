@@ -356,6 +356,7 @@ HEADLINE_CARDS = [
     dict(slug="shared-lives-burnley-carers", eyebrow="Burnley  ·  Adult social care"),
     dict(slug="st-davids-place-preston-supported-living", eyebrow="Lancashire  ·  Adult social care"),
     dict(slug="st-martins-court-lancaster-extra-care", eyebrow="Lancashire  ·  Adult social care"),
+    dict(slug="woodlands-care-home-christmas-dinner", eyebrow="Lancashire  ·  Adult social care"),
 ]
 
 # Existing landscape charts that are not 1200x630, fitted whole into a card.
