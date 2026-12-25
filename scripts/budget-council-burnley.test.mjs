@@ -96,7 +96,7 @@ test('every figure, rule and option names a source that exists', () => {
 
 test('no em dashes or en dashes in the game\'s words', () => {
   const files = ['src/games/budget-council/burnley/content.js', 'src/games/budget-council/burnley/ui.js', 'src/games/rooms/burnley.js', 'src/games/rooms/plans.js',
-    'src/pages/budget-council/burnley/index.astro', 'src/components/budget-council/Shell.astro',
+    'src/pages/_budget-council/burnley/index.astro', 'src/components/budget-council/Shell.astro',
     ...['papers', 'amendments', 'minutes', 'chamber', 'sources'].map((f) => `src/data/budget-council/burnley/${f}.json`)];
   for (const f of files) {
     const t = readFileSync(new URL('../' + f, import.meta.url), 'utf8');

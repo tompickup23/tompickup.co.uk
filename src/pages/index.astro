@@ -1,4 +1,5 @@
 ---
+import { DATA_PROJECTS } from '../data/projects';
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
 import AudiencePaths from '../components/AudiencePaths.astro';
@@ -210,33 +211,22 @@ const LGR_UNITS = [
     </div>
   </section>
 
-  {/* Things to try. The Voice prototype is linked but stays noindex and out of the sitemap
-      (plan of 8 November 2026, decision 3 (b)): Cabinet has not agreed the product. */}
+  {/* The partner sites, read from the projects list so the two cannot drift. */}
   <section class="try-section" aria-labelledby="try-title">
     <div class="container">
       <div class="try">
         <div class="latest-head">
-          <h2 id="try-title">Try it yourself</h2>
+          <h2 id="try-title">Look up the public record</h2>
         </div>
         <ul>
-          <li>
-            <a href="/lcc-budget-game/">
-              <span class="try-title">Lancashire Budget Challenge</span>
-              <span class="try-desc">Where the county council's money goes, and whether you can balance next year's budget.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/burnley-budget-game/">
-              <span class="try-title">Burnley Budget Challenge</span>
-              <span class="try-desc">Where the borough council's money goes, and whether you can close its budget gap for the next two years.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/lancashire-voice/">
-              <span class="try-title">Lancashire Voice, a prototype</span>
-              <span class="try-desc">A clickable prototype of a resident engagement platform. Not a council service; nothing you enter is collected.</span>
-            </a>
-          </li>
+          {DATA_PROJECTS.map((site) => (
+            <li>
+              <a href={site.href}>
+                <span class="try-title">{site.title}</span>
+                <span class="try-desc">{site.desc}</span>
+              </a>
+            </li>
+          ))}
         </ul>
       </div>
     </div>

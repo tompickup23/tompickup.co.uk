@@ -1,6 +1,6 @@
 /* Guards that parked sections do not reach production.
  *
- * Two sections are parked, for different reasons, both recorded in
+ * Eight page folders are parked, for different reasons, all recorded in
  * docs/parked-sections.md:
  *
  *   _lancs  The Lancashire Business Observatory. 1,074 of the site's 1,112 pages,
@@ -10,6 +10,8 @@
  *   _doge   The Burnley spending explorer. Retired, not deleted: the same payments
  *           are on aidoge.co.uk/councils/burnley/, checked by hand against the
  *           council's own files, so a second copy here only split the record.
+ *   the interactives  Six folders holding seven games and prototypes, archived on
+ *           25 December 2026 so this site points readers to the partner sites.
  *
  * `pre`  runs before a build: refuses to build while a section is in the routed
  *        tree, which is how scripts/parked-dev.sh leaves it mid-session.
@@ -26,7 +28,18 @@ const DIST = 'dist';
 const PARKED = [
   { live: 'src/pages/lancs', parked: 'src/pages/_lancs', out: 'lancs', dev: 'observatory' },
   { live: 'src/pages/doge', parked: 'src/pages/_doge', out: 'doge', dev: 'doge' },
+  ...[
+    'lcc-budget-game',
+    'burnley-budget-game',
+    'lancashire-voice',
+    'young-lancashire-voice',
+    'budget-council',
+    'the-padiham-job',
+  ].map((name) => ({ live: `src/pages/${name}`, parked: `src/pages/_${name}`, out: name, dev: 'interactives' })),
 ];
+
+/* Files only the archived interactives use. Keep in step with scripts/strip-parked-data.mjs. */
+const PARKED_FILES = ['games', 'images/share/lcc-budget-game.png', 'images/share/burnley-budget-game.png'];
 
 /* Data that only the parked pages read. Prefix match inside dist/data. */
 const PARKED_DATA = ['company', 'biz-', 'burnley-spending-'];
@@ -63,6 +76,18 @@ if (mode === 'pre') {
     if (fs.existsSync(path.join(DIST, section.out))) {
       offenders.push(`${DIST}/${section.out}/ was generated`);
     }
+  }
+
+  for (const file of PARKED_FILES) {
+    if (fs.existsSync(path.join(DIST, file))) offenders.push(`${DIST}/${file} was published`);
+  }
+
+  /* A live page linking to an archived one would send the reader to the 404 page. */
+  const links = new RegExp(`href="(?:https://tompickup\\.co\\.uk)?/(${PARKED.map((s) => s.out).join('|')})/`);
+  for (const file of fs.readdirSync(DIST, { recursive: true })) {
+    if (!file.endsWith('.html')) continue;
+    const hit = fs.readFileSync(path.join(DIST, file), 'utf-8').match(links);
+    if (hit) offenders.push(`${file} links to /${hit[1]}/`);
   }
 
   const data = path.join(DIST, 'data');

@@ -1,7 +1,7 @@
 ---
 title: "Young Lancashire Voice: a council meeting you can sit in"
 date: 2026-11-14T08:00:00Z
-updated: 2026-12-24
+updated: 2026-12-25
 description: "A prototype for young people: take a seat in the county council chamber, move your own motion and vote on it. A whole class can now run the meeting on one screen. The idea came from a Burnley resident."
 seoTitle: "Young Lancashire Voice: a virtual council meeting"
 seoDescription: "A free prototype for young people: sit in the county council chamber, move a motion and vote. Now with a class meeting on one screen. Not a council service."
@@ -18,7 +18,9 @@ featured: false
 draft: false
 ---
 
-[Young Lancashire Voice](/young-lancashire-voice/) is a prototype I have built for young people. You take a seat in the county council chamber, sit through a short meeting, move a motion of your own and see it put to the vote. It runs in a browser, on a phone or a computer. It asks for no name and no account, and what you choose in it is not collected, stored or sent. The site counts page visits, without cookies.
+**Update, 25 December 2026:** Young Lancashire Voice and Lancashire Voice have been archived and can no longer be used on this site. This article is kept as a record of the prototype.
+
+Young Lancashire Voice is a prototype I have built for young people. You take a seat in the county council chamber, sit through a short meeting, move a motion of your own and see it put to the vote. It runs in a browser, on a phone or a computer. It asks for no name and no account, and what you choose in it is not collected, stored or sent. The site counts page visits, without cookies.
 
 The idea of a virtual council meeting was not mine. It came from Wayne Walsh, who lives in Burnley, and I am grateful to him for it. The design, the wording and any mistakes are mine.
 
@@ -30,7 +32,7 @@ And a second. This is a prototype example, shown to illustrate an idea. It is no
 
 1. **Write a motion.** A motion asks the council to do something. You build yours from set parts: something the county council runs, such as libraries, buses or the roads near schools; why it matters; what should happen; and how it is paid for. If you want to change something the county council does not run, the page tells you who does.
 2. **Take your seat.** You choose a numbered seat in the chamber and the meeting begins. It follows the order of a real Full Council meeting: apologies, declarations of interest, public question time, councillors' questions, a report to agree, and then your motion.<sup class="cite"><a href="#source-1">1</a></sup> The Chairman calls you. You ask a question, move your motion, decide whether to accept a change to it, and have the last word before the vote.
-3. **Ask Lancashire.** The same motion is then put as a statement, the way it would be put to young people across the county. One link carries it to [Lancashire Voice](/lancashire-voice/), my prototype for asking every resident, so the two answers could be read side by side.
+3. **Ask Lancashire.** The same motion is then put as a statement, the way it would be put to young people across the county. One link carries it to Lancashire Voice, my prototype for asking every resident, so the two answers could be read side by side.
 4. **See what happens next.** The page ends with the real ways a young person can be heard today: a public question at Full Council, a petition, the Lancashire Youth Council, the Great Lancashire Debate, and a letter to your county councillor.<sup class="cite"><a href="#source-1">1</a></sup><sup class="cite"><a href="#source-2">2</a></sup>
 
 Every line the Chairman speaks comes with the same thing said in plain words underneath.
@@ -69,8 +71,6 @@ The room is built from simple shapes and drawn patterns. There is no photograph 
 - The other motions on the Ask Lancashire screen are examples written for the prototype. No votes are gathered from anyone.
 - No decision has been made about Young Lancashire Voice or Lancashire Voice. Both are my prototypes, shown so people can see how the two would join.
 
-## Try it and tell me
+## Get in touch
 
-If you are a young person, a parent, a teacher or a youth worker and you try it, please [tell me how it went](/contact/), good or bad. Three things help most: which words were still too hard, where the meeting dragged, and whether anyone changed their mind in the debate.
-
-[Open Young Lancashire Voice](/young-lancashire-voice/)
+If you tried it with a young person or a class, I would still like to hear [how it went](/contact/), good or bad.
