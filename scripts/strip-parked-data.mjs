@@ -18,7 +18,8 @@ const DATA = 'dist/data';
 /* Matched as exact name or prefix. Keep in step with PARKED_DATA in the guard. */
 const PARKED_DATA = ['company', 'biz-', 'burnley-spending-'];
 
-if (!fs.existsSync(DATA)) process.exit(0);
+/* Files only the archived interactives use. Keep in step with PARKED_FILES in the guard. */
+const PARKED_FILES = ['dist/games', 'dist/images/share/lcc-budget-game.png', 'dist/images/share/burnley-budget-game.png'];
 
 let files = 0;
 let bytes = 0;
@@ -35,7 +36,9 @@ const remove = (target) => {
   fs.unlinkSync(target);
 };
 
-for (const entry of fs.readdirSync(DATA)) {
+for (const file of PARKED_FILES) if (fs.existsSync(file)) remove(file);
+
+for (const entry of fs.existsSync(DATA) ? fs.readdirSync(DATA) : []) {
   if (PARKED_DATA.some((prefix) => entry === prefix || entry.startsWith(prefix))) {
     remove(path.join(DATA, entry));
   }

@@ -1,7 +1,7 @@
 ---
 title: "The Padiham Job: what the game does and who it could help"
 date: 2026-11-11T21:30:00Z
-updated: 2026-12-24
+updated: 2026-12-25
 description: "A free game on the real streets of Padiham. What you can do in it, and how a parent, teacher or travel trainer can now set a practice route for someone to walk."
 seoTitle: "The Padiham Job: features, benefits and uses"
 seoDescription: "A free browser game on Padiham's real streets: jobs, history plaques, litter picking, and practice routes a parent or teacher can set for a learner."
@@ -13,7 +13,9 @@ featured: false
 draft: false
 ---
 
-[The Padiham Job](/the-padiham-job/) is a free game that runs in your browser, on a phone or a computer. You walk the real streets of Padiham town centre, past the real Town Hall, the real shops and the real river. It asks for no name and no account, it has no adverts and no chat, and your progress is kept on your own device.
+**Update, 25 December 2026:** The Padiham Job has been archived and can no longer be played on this site. Links to practice routes no longer work. This article is kept as a record of what the game did.
+
+The Padiham Job is a free game that runs in your browser, on a phone or a computer. You walk the real streets of Padiham town centre, past the real Town Hall, the real shops and the real river. It asks for no name and no account, it has no adverts and no chat, and your progress is kept on your own device.
 
 It now has a use beyond fun, and that comes first here. The rest of the game follows.
 
@@ -78,7 +80,7 @@ You can walk, run or sprint, and jump for the fun of it. The controls are shown 
 
 **People who find games hard to use.** The clock is off unless you ask for it. The settings include a calm town, larger text, stronger contrast, less movement on screen and messages that stay until you close them. The whole game can be played from a keyboard, and the way to the next place is given in words as well as by an arrow and a map. On a phone, the thumbstick comes to wherever your thumb lands.
 
-**Anyone who cannot have the pubs on screen.** [The plain version](/the-padiham-job/?edition=clean) keeps the pub doors shut and leaves out the caricature by the Town Hall. Practice routes always use it.
+**Anyone who cannot have the pubs on screen.** The plain version keeps the pub doors shut and leaves out the caricature by the Town Hall. Practice routes always use it.
 
 **Anyone who loves the town.** Picking up litter, doing a good turn and saying hello are small things. They are also what a good town is made of, and the game rewards them.
 
@@ -93,10 +95,6 @@ You can walk, run or sprint, and jump for the fun of it. The controls are shown 
 - A practice route cannot show a photograph of the real corner, which is where I think it would help most.
 - It is one person's project and it is still being built.
 
-## Try it and tell me
+## Get in touch
 
-If you teach, support or care for someone who might use a practice route, please [set one up](/the-padiham-job/?edition=clean#practice) and [tell me how it went](/contact/), good or bad. Three things help most: which route you set, whether the person used it before the real walk, and where they got stuck.
-
-[Play The Padiham Job](/the-padiham-job/)
-
-If you run a business shown in the game and want it changed or taken out, [get in touch](/contact/) and it will be done.
+If you used a practice route with someone, I would still like to hear [how it went](/contact/), good or bad.

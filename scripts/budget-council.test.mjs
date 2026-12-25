@@ -140,7 +140,7 @@ test('every figure and rule names a source that exists', () => {
 });
 
 test('no em dashes or en dashes in the game\'s words', () => {
-  const files = ['src/games/budget-council/lancashire/content.js', 'src/games/budget-council/lancashire/ui.js', 'src/games/budget-council/engine.js', 'src/games/budget-council/app.js', 'src/pages/budget-council/index.astro',
+  const files = ['src/games/budget-council/lancashire/content.js', 'src/games/budget-council/lancashire/ui.js', 'src/games/budget-council/engine.js', 'src/games/budget-council/app.js', 'src/pages/_budget-council/index.astro',
     ...['papers', 'amendments', 'minutes', 'chamber', 'sources'].map((f) => `src/data/budget-council/lancashire/${f}.json`)];
   for (const f of files) {
     let t;

@@ -1,7 +1,7 @@
 ---
 title: "Where Your Council Tax Goes in Burnley"
 date: 2026-10-21T09:00:00
-updated: 2026-12-24
+updated: 2026-12-25
 description: "Most Burnley homes pay £1,693.54 a year in council tax. Here is who gets it, what it pays for, and the gap in next year's county council budget."
 seoTitle: "Where your council tax goes in Burnley, 2026/27"
 seoDescription: "A Burnley Band A bill is £1,693.54. 71p of every pound goes to the county council. See where it goes, and the gap in the 2027/28 budget."
@@ -36,8 +36,6 @@ data:
   links:
     - label: "Lancashire County Council: planning the council's budget, 2027/28"
       url: "https://www.lancashire.gov.uk/council/finance/planning-the-councils-budget/"
-    - label: "Try balancing the budget: Lancashire Budget Challenge"
-      url: "https://tompickup.co.uk/lcc-budget-game/"
   method: "Every figure is for 2026/27, the bills now being paid, and is copied from the source named or worked out from it. Council tax is not earmarked to services, apart from the adult social care precept, so the amounts per service share out each body's part of your bill in proportion to its net budget. They picture the budget; they are not an invoice. The adult social care groups are at Quarter 1 2026/27, a later point than the February budget."
 featured: false
 draft: false
@@ -142,5 +140,3 @@ The county council puts it this way:
 ## The challenge for next year
 
 The consultation sets out the scale of it: "Even if council tax increased by the maximum amount currently permitted (4.99%), the council would still need to identify around £79 million of savings and efficiencies to balance next year's budget."<sup class="cite"><a href="#source-10">10</a></sup>
-
-You can try it yourself. The [Lancashire Budget Challenge](/lcc-budget-game/) starts with **no council tax rise**, so the whole gap is on the table, and lets you choose between council tax, spending and reserves.

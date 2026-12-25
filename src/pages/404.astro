@@ -1,12 +1,12 @@
 ---
 /* GitHub Pages serves dist/404.html, with a 404 status, for any URL that does not
-   exist. Without this page it showed GitHub's own. Old /lancs/ and /doge/ links
-   land here too, which is intended: those sections are parked.
+   exist. Without this page it showed GitHub's own. Links to parked sections
+   land here too, which is intended (docs/parked-sections.md).
 
    The page is one file for every wrong address, so it cannot know at build time
    what was asked for. The shared NotFound component (vendored base layer) reads
    the address in the browser, shows it back, names the closest pages that do
-   exist and says what happened to the two retired sections. Without script the
+   exist and says what happened to the retired sections. Without script the
    reader still has the sentence and the main links. */
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
@@ -20,8 +20,6 @@ const pages = [
   { url: '/news/public-debates/', title: 'Public debates' },
   { url: '/lgr/', title: 'Local government reorganisation in Lancashire' },
   { url: '/burnley-economy/', title: 'Burnley economy' },
-  { url: '/lcc-budget-game/', title: 'Lancashire County Council budget game' },
-  { url: '/burnley-budget-game/', title: 'Burnley Borough Council budget game' },
   { url: '/projects/', title: 'Projects' },
   { url: '/about/', title: 'About Tom Pickup' },
   { url: '/contact/', title: 'Contact' },
@@ -42,6 +40,38 @@ const retired = [
     message: 'The Burnley spending explorer was retired from this site in September 2026. The same payments, checked against the council\'s files, are on AI DOGE.',
     href: 'https://aidoge.co.uk/councils/burnley/',
     label: 'Burnley on AI DOGE',
+  },
+  {
+    prefix: '/burnley-budget-game',
+    message: 'The Burnley Budget Challenge was retired from this site in December 2026. The Burnley budget game is on UK Council Tax.',
+    href: 'https://ukcounciltax.co.uk/councils/burnley/budget-game/',
+    label: 'Burnley budget game on UK Council Tax',
+  },
+  {
+    prefix: '/lcc-budget-game',
+    message: 'The Lancashire Budget Challenge was retired from this site in December 2026.',
+    href: '/news/where-your-council-tax-goes-burnley/',
+    label: 'Where your council tax goes in Burnley',
+  },
+  {
+    prefix: '/young-lancashire-voice',
+    message: 'The Young Lancashire Voice prototype was retired from this site in December 2026.',
+    href: '/news/young-lancashire-voice-a-council-meeting-you-can-sit-in/',
+    label: 'Read about the prototype',
+  },
+  {
+    prefix: '/lancashire-voice',
+    message: 'The Lancashire Voice prototype was retired from this site in December 2026.',
+  },
+  {
+    prefix: '/budget-council',
+    message: 'The Budget Council simulators were retired from this site in December 2026.',
+  },
+  {
+    prefix: '/the-padiham-job',
+    message: 'The Padiham Job was retired from this site in December 2026.',
+    href: '/news/the-padiham-job-what-it-does-and-who-it-could-help/',
+    label: 'Read about the game',
   },
 ];
 ---

@@ -21,7 +21,7 @@ const ROOT = fileURLToPath(new URL('../', import.meta.url));
 export const W = 1200;
 export const H = 630;
 export const DATA = 'src/data/burnley-budget-game/game.html';
-export const PAGE_SRC = 'src/pages/burnley-budget-game/index.astro';
+export const PAGE_SRC = 'src/pages/_burnley-budget-game/index.astro';
 export const PNG_OUT = 'public/images/share/burnley-budget-game.png';
 export const SIDECAR = 'src/data/burnley-budget-game/card-figures.json';
 /* The hex values are the game's and the Lancashire card's: --hero, --hero-ink, --mute, --line. */

@@ -53,10 +53,15 @@ npm run dev:observatory          # Run the parked Observatory locally, then re-p
 
 ## Parked sections (see `docs/parked-sections.md`)
 
-Two sections are parked: in the repo, runnable locally, not published. Both are held
+Three groups are parked: in the repo, runnable locally, not published. All are held
 out of the routed tree by Astro's underscore rule, and `prebuild`/`postbuild` guards
 (`scripts/guard-parked.mjs`) fail the build if either the routes or their data reach
-`dist/`. View them with `npm run dev:observatory` and `npm run dev:doge`.
+`dist/`. View them with `npm run dev:observatory`, `npm run dev:doge`
+and `npm run dev:interactives`.
+
+**Games and prototypes (25 Dec 2026).** Both Budget Challenges, Lancashire Voice, Young Lancashire
+Voice, both Budget Council simulators and The Padiham Job, archived so the site points to the partner
+sites. A live page may not link to them; the postbuild guard checks.
 
 **Burnley spending explorer, `/doge/` (11 Sep 2026)** at `src/pages/_doge/`. Retired as
 a duplicate: the same payments are on `aidoge.co.uk/councils/burnley/`, checked against
@@ -98,9 +103,9 @@ and `scripts/guard-unreferenced.mjs` fails the build if an unlinked file under
 - All data processing in ETL pipeline, not in request handlers
 
 ## Related Projects
-Nineteen projects listed in `src/data/projects.ts` since 15 November 2026, when the two Budget Council
-simulators joined the two budget games. Young Lancashire Voice was added on 13 November (a noindex prototype beside Lancashire Voice; the two pass a motion as four numbers after the #, parts in `src/data/young-lancashire-voice/motions.json`) (and twelve public tompickup23 GitHub
-repositories as of 3 November 2026). This site is the portfolio hub.
+Twelve projects listed in `src/data/projects.ts` since 25 December 2026, when seven games and prototypes
+were archived (see Parked sections). Twelve public tompickup23 GitHub repositories as of 3 November 2026.
+This site is the portfolio hub.
 
 ## Cross-repo lessons (5 Jul 2026)
 

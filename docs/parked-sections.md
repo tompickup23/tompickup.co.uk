@@ -1,6 +1,6 @@
 # Parked sections
 
-Two sections are parked: kept in the repo, kept runnable locally, not published.
+Three groups are parked: kept in the repo, kept runnable locally, not published.
 
 ## The Lancashire Business Observatory
 
@@ -127,6 +127,36 @@ which `/doge/` never covered. The council's own publication is the primary sourc
 and it is more complete than the copy that was here, so nothing was lost by
 parking. The data is also still in `public/data/burnley-spending-2023-24.json` and
 the page still runs under `npm run dev:doge`.
+
+## The games and prototypes
+
+**Archived 25 December 2026**, on Tom's decision, so the site points readers to the
+partner sites. Seven interactives in six folders:
+
+| Was at | Folder now |
+|---|---|
+| `/lcc-budget-game/` | `src/pages/_lcc-budget-game/` |
+| `/burnley-budget-game/` | `src/pages/_burnley-budget-game/` |
+| `/lancashire-voice/` | `src/pages/_lancashire-voice/` |
+| `/young-lancashire-voice/` | `src/pages/_young-lancashire-voice/` |
+| `/budget-council/` and `/budget-council/burnley/` | `src/pages/_budget-council/` |
+| `/the-padiham-job/` | `src/pages/_the-padiham-job/` |
+
+`npm run dev:interactives` runs all seven locally and re-parks them on exit. Their code
+and data stay in `src/games/`, `src/data/` and `public/games/`. `strip-parked-data.mjs`
+removes `dist/games/` and the two budget game cards from each build, and
+`guard-parked.mjs` fails the build if any of it ships or a live page links to it.
+
+- **Burnley budget game:** UK Council Tax has its own copy, at
+  `ukcounciltax.co.uk/councils/burnley/budget-game/`. The 404 page points there.
+- **Lancashire budget game:** not on another site. It needs a neutral edition first, and
+  UK Council Tax has no county council page yet.
+- **Articles:** the two about The Padiham Job and Young Lancashire Voice stay, each with
+  a dated note. The council tax article lost its link to the Lancashire game.
+- **Checks:** the Budget Council tests still run in the deploy workflow. The two budget
+  card tests and guards need the built pages, so they no longer run. Put them back in
+  `package.json` and `deploy.yml` if either game returns.
+- **Do not add these addresses to `robots.txt`.** They must stay crawlable to drop out.
 
 ## When the Observatory comes back
 
