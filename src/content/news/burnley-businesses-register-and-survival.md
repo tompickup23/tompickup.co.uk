@@ -2,7 +2,7 @@
 title: "Burnley's businesses: a steady base, and new firms that struggle to last"
 ogImage: "/images/share/burnley-businesses-register-and-survival.png"
 date: 2026-10-25T23:09:56Z
-updated: 2026-11-28
+updated: 2026-12-25
 description: "The official figures on Burnley's businesses: how long new firms last, how many companies are active, the largest employers registered here, and the town's shops and premises."
 seoTitle: "Burnley's businesses: survival, size and premises"
 seoDescription: "Burnley's businesses in official figures: new firms less likely to last five years than in England, a steady, mostly small base, and shops worth less."
@@ -39,7 +39,7 @@ draft: false
 
 This is a look at Burnley's businesses from the official figures. They cover new and surviving firms, the company register, business property and food premises.
 
-The main finding is about new businesses. Firms started in Burnley are less likely to last five years than in England or any neighbouring area. The number of businesses is steady and most of them are small. Leaving aside two addresses used by insolvency practitioners, which hold many companies from outside the area, the share of Burnley companies no longer active is close to the Lancashire figure.
+The main finding is about new businesses. Firms started in Burnley in 2019 were less likely to last five years than those in England or any neighbouring area. Of those started in 2020, Burnley's share was below England's but above Pendle's. The number of businesses is steady and most of them are small. Leaving aside two addresses used by insolvency practitioners, which hold many companies from outside the area, the share of Burnley companies no longer active is close to the Lancashire figure.
 
 <div class="viz-panel-reform">
 <div class="viz-grid viz-grid-2">
@@ -70,7 +70,7 @@ The main finding is about new businesses. Firms started in Burnley are less like
 
 ## New firms last less often
 
-The ONS follows each year's new businesses to see how many survive. Of the 400 businesses born in Burnley in 2019, 110 were still trading five years later: 27.5%. For England the figure is 38.3%, and for Pendle next door 44.6%. Burnley's is the lowest of the nearby areas.<sup class="cite"><a href="#source-1">1</a></sup>
+The ONS follows each year's new businesses to see how many survive. Of the 400 businesses born in Burnley in 2019, 110 were still trading five years later: 27.5%. For England the figure is 38.3%, and for Pendle next door 44.6%. For businesses born in 2019, Burnley's is the lowest of the nearby areas.<sup class="cite"><a href="#source-1">1</a></sup>
 
 <div class="viz-panel">
 <div class="viz-label teal">Businesses born in 2019 still trading five years later</div>
