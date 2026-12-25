@@ -2,6 +2,7 @@
 title: "Why Lancashire's Cabinet kept the door open to a legal challenge"
 ogImage: "/images/share/lancashire-lgr-protective-claim.png"
 date: 2026-10-04T15:56:11+01:00
+updated: 2026-12-25
 description: "What Lancashire County Council's Cabinet decided on 1 October 2026 about the Government's July decision to replace the county's councils with four unitaries, the reasons its report gave, and the full item on video."
 seoDescription: "What the county Cabinet decided on 1 October 2026 about the July decision on Lancashire's councils, the reasons its report gave, and the item on video."
 category: "Lancashire"
@@ -22,11 +23,17 @@ sources:
     url: "https://www.lancasterguardian.co.uk/news/politics/lancashire-county-council-local-government-reorganisation-judicial-review-legal-challenge-9263189"
   - text: "Greatest Hits Radio Lancashire, Legal options kept open over Lancashire shake-up, Paul Faulkner, Local Democracy Reporting Service, 4 October 2026"
     url: "https://www.hellorayo.co.uk/greatest-hits/lancashire/news/legal-action-shake-up"
+  - text: "Ministry of Housing, Communities and Local Government, Local government reorganisation: withdrawn letter to 9 areas, letter from the Minister for Local Government, Devolution and Regional Growth to council leaders and chief executives, 29 October 2026, p. 2"
+    url: "https://assets.publishing.service.gov.uk/media/6ae36c6ed22fc5fecb3eb7f9/Local_government_reorganisation_-_withdrawn_letter_to_9_areas.pdf"
+  - text: "House of Commons, Local Government Reorganisation, written statement HCWS432, 29 October 2026"
+    url: "https://questions-statements.parliament.uk/written-statements/detail/2026-10-29/hcws432"
 featured: false
 draft: false
 ---
 
 *By Tom Pickup, Lancashire county councillor and Cabinet Member for Adult Social Care. I sit on the Cabinet that took this decision and I voted for it. Proceedings may follow, so this piece sets out what was decided and why, from the Cabinet report and the webcast, and does not discuss the merits of any claim.*
+
+> **Update, 25 December 2026.** On 29 October the Government withdrew the July decision for Lancashire, Blackburn with Darwen and Blackpool. Its letter to council leaders says "all options and proposals in your area will remain under consideration as part of the review".<sup class="cite"><a href="#source-8">8</a></sup><sup class="cite"><a href="#source-9">9</a></sup> The article below describes the position on 1 October, and its dates and next steps are as they stood then.
 
 On Thursday 1 October, Lancashire County Council's Cabinet agreed to protect the council's ability to challenge the Government's July decision on local government reorganisation. If the Government does not confirm in time that the decision has been withdrawn, the council may file a "protective" judicial review claim and ask the court to pause it while the Government's own review runs. Any claim must be filed "promptly and in any event by 16 October 2026". The report estimates the cost "at approximately £5,000" if the claim is stayed at an early stage.<sup class="cite"><a href="#source-1">1</a></sup>
 
