@@ -57,9 +57,9 @@ featured: false
 draft: false
 ---
 
-The late accounts that caused Burnley FC's transfer embargo have now been filed. This is what they show.<sup class="cite"><a href="#source-1">1</a></sup>
+The late accounts that caused Burnley FC's transfer embargo have now been filed, and the embargo has been lifted. This is what the latest set shows, and what it does not mention.<sup class="cite"><a href="#source-1">1</a></sup>
 
-The company that owns 82.7% of Burnley FC's holding company has put those shares up as security for a loan. The borrower is a Luxembourg company in the same ownership group. If the loan goes into default and the lenders' agent becomes entitled to act, it can fill in a new owner's name on a signed share transfer form. The deed says it must follow the applicable football league rules.<sup class="cite"><a href="#source-2">2</a></sup>
+The company that owns 82.7% of Burnley FC's holding company has put those shares up as security for a loan. The borrower is a Luxembourg company in the same ownership group. If the loan goes into default and the lenders' agent becomes entitled to act, the deed lets it fill in a new owner's name on a share transfer form the company had to sign in advance. I have seen nothing that says the loan is in default. The deed says it must follow the applicable football league rules.<sup class="cite"><a href="#source-2">2</a></sup>
 
 The company's accounts, signed 14 months after the charge, do not mention it. The charge has been on the public register since October 2025.<sup class="cite"><a href="#source-1">1</a></sup><sup class="cite"><a href="#source-3">3</a></sup>
 
@@ -69,10 +69,10 @@ I analysed every page of the accounts with the help of software, and read the le
 
 ## The short version
 
-- Money from the parent company's own owner is recorded as a debt: £129.4m was payable when the accounts were signed in December 2026.
-- On paper the group owed £64.1m more than it owned at 31 March 2025.
+- Recent money from the parent company's own owner is recorded as a debt: £129.4m was payable when the accounts were signed in December 2026.
+- On paper the group owed £64.1m more than it owned at 31 March 2025, up from £54.9m a year earlier.
 - Two loans fall due in 2027 and had not been formally renewed when the accounts were signed.
-- Television income roughly halves in the Championship, and Burnley gets two years of parachute payments, not three.<sup class="cite"><a href="#source-4">4</a></sup><sup class="cite"><a href="#source-5">5</a></sup>
+- Television income has roughly halved in the Championship, and Burnley can get two years of parachute payments, not three.<sup class="cite"><a href="#source-4">4</a></sup><sup class="cite"><a href="#source-5">5</a></sup>
 
 By "the group" I mean the parent company and the companies under it, including the club.
 
@@ -93,11 +93,14 @@ The deed says the loan is to Velocity Capital (Luxembourg) S.à r.l., and that t
 
 The accounts run to 31 March 2025, and the charge came later, in October 2025. They were signed on 22 December 2026. They list other events after March 2025: transfers, head coaches, a compensation award, new funding and the embargo.
 
-They do not mention the guarantee or this charge. I analysed every page with the help of software. They do say the assets of the club's holding company and its subsidiaries are separately pledged as security for the group's bank loans. The charge itself has been on the public register at Companies House since October 2025.<sup class="cite"><a href="#source-1">1</a></sup><sup class="cite"><a href="#source-3">3</a></sup>
+They do not mention the guarantee or this charge. They do say the assets of the club's holding company and its subsidiaries are separately pledged as security for the group's bank loans. The charge itself has been on the public register at Companies House since October 2025.<sup class="cite"><a href="#source-1">1</a></sup><sup class="cite"><a href="#source-3">3</a></sup>
+
+
+Two football finance sites, [theesk](https://theesk.org/2026/10/28/velocity-capital-uk-holdings-burnley-parent/) and [The Pyramid](https://www.thepyramidfinance.com/news/burnley-velocity-capital-strike-off-football-regulator), reported in autumn 2026 that this charge existed and asked what it covered. The deed answers that.
 
 ## Who the borrower is
 
-The borrower is owned by the same Jersey company as Burnley's UK parent. It is also the registered owner of the group's Spanish company.<sup class="cite"><a href="#source-6">6</a></sup><sup class="cite"><a href="#source-7">7</a></sup> Press reports describe that Spanish company as the owner of RCD Espanyol, which the same group bought in 2025.<sup class="cite"><a href="#source-8">8</a></sup>
+The borrower is owned by the same Jersey company as Burnley's UK parent. In October 2025 it was also registered as the owner of a Spanish company, Velocity Capital (ESP) Holdings.<sup class="cite"><a href="#source-6">6</a></sup><sup class="cite"><a href="#source-7">7</a></sup> Press reports describe that Spanish company as the owner of RCD Espanyol, which Burnley's owners bought in 2025.<sup class="cite"><a href="#source-8">8</a></sup>
 
 I have seen no document that says the loan paid for Espanyol. The deed does not say what it was for, and I have not seen the loan agreement.
 
@@ -110,13 +113,13 @@ For years the club group was owed large sums by the company above it: £124.1m a
 <figcaption>Owed to the Burnley group by its parent company. The debtor was Calder Vale Holdings up to 2023 and Velocity Capital after that. Source: Burnley FC Holdings Limited, Annual Report and Financial Statements, years to 31 July 2022 (note 3, p. 27), 2023 (note 3, p. 27), 2024 (note 15), 2025 (note 2, p. 23) and 2026 (note 2, p. 24).</figcaption>
 </figure>
 
-The parent company's own accounts record new money too. They say the group received £98.0m from its parent after March 2025, and that the total "payable to the parent undertaking" (the company above it) was £129.4m when the accounts were signed. The accounts do not say whether this is the same money the club was describing.<sup class="cite"><a href="#source-1">1</a></sup>
+The parent company's own accounts record new money too. They say the group received £98.0m from its parent after March 2025, and that the total "payable to the parent undertaking" (the company above it) was £129.4m when the accounts were signed. At 31 March 2025 it was £31.4m. The accounts do not say whether this is the same money the club was describing.<sup class="cite"><a href="#source-1">1</a></sup>
 
 In the accounts, it is recorded as a debt. It is owed by the parent group, not by the club.<sup class="cite"><a href="#source-1">1</a></sup>
 
 ## The warning
 
-BDO, the auditor, gave the accounts a clean opinion, meaning it did not qualify them, and agreed they could be prepared on the basis that the group will keep trading. It also reported a "material uncertainty". If money from player sales, refinancing and the parent falls well short of forecast, or more funding is needed, it says that "may cast significant doubt" on the group's ability to continue as a going concern, meaning to keep trading and pay its bills. An appeal against a compensation award to the club is another uncertainty.<sup class="cite"><a href="#source-1">1</a></sup>
+BDO, the auditor, gave the accounts a clean opinion, meaning it did not qualify them, and agreed they could be prepared on the basis that the group will keep trading. It also reported a "material uncertainty". That is a formal warning to readers, not a prediction. If money from player sales, refinancing and the parent falls well short of forecast, or more funding is needed, it says that "may cast significant doubt" on the group's ability to continue as a going concern, meaning to keep trading and pay its bills. An appeal against a compensation award to the club is another uncertainty.<sup class="cite"><a href="#source-1">1</a></sup>
 
 Loans of £18.3m and £15.9m fall due in January and August 2027. The accounts say talks were under way but new terms had not been formally agreed.
 
@@ -129,27 +132,27 @@ The directors say they "remain confident" the group will keep going. They say it
 <figcaption>Television rights income: £47.8m (2022/23), £110.6m (2023/24), £55.2m (2024/25), £118.9m (2025/26). Source: Burnley FC Holdings Limited accounts, years to 31 July 2024, 2025 and 2026, note 3.</figcaption>
 </figure>
 
-Television money is most of the club's income, and it roughly halves in the Championship. It was £118.9m of the club's total income (turnover) of £144.5m in the Premier League in 2025/26. The year before, in the Championship, it was £55.2m of £71.7m.<sup class="cite"><a href="#source-4">4</a></sup>
+Television money is most of the club's income, and it roughly halves in the Championship. The last time Burnley went down, it fell from £110.6m in 2023/24 to £55.2m in 2024/25. It was £118.9m of the club's total income (turnover) of £144.5m in the Premier League in 2025/26. The year before, in the Championship, it was £55.2m of £71.7m.<sup class="cite"><a href="#source-4">4</a></sup>
 
 The club's own accounts call relegation "the principal risk to the Group", meaning the club's own group of companies.<sup class="cite"><a href="#source-4">4</a></sup>
 
-Relegated clubs get "parachute payments", Premier League money to soften the drop, for up to three seasons. Under the league's rules a club that goes down after a single season gets only the first two. For Burnley that means this season and next.<sup class="cite"><a href="#source-5">5</a></sup>
+Relegated clubs get "parachute payments", Premier League money to soften the drop, for up to three seasons. Under the league's current rules a club that goes down after a single season gets only the first two. For Burnley that means this season and next, unless it is promoted first.<sup class="cite"><a href="#source-5">5</a></sup>
 
 ## What Espanyol's seller says about Burnley's TV money
 
-The group bought Espanyol from Rastar Group, a company on the Shenzhen stock exchange. Rastar took part of the price in shares of the Jersey company. Its announcement to the stock exchange on 15 July 2025 describes the terms.<sup class="cite"><a href="#source-10">10</a></sup>
+The Jersey company agreed to buy Espanyol from Rastar Group, a company on the Shenzhen stock exchange, in July 2025. Rastar took part of the price in shares of the Jersey company. Its announcement to the stock exchange on 15 July 2025 describes the terms.<sup class="cite"><a href="#source-10">10</a></sup>
 
 It says Rastar can require the Jersey company to buy back a 6.33% stake for €27.5m two years after completion. It says Burnley Football & Athletic Company is to pledge its Premier League television income as security for that, two months before the buyback date.
 
 Those are the terms as Rastar described them in July 2025, some of them in an agreement still to be signed at completion. This is my reading of the Chinese text. I have found nothing showing whether the club agreed to such a pledge, whether one has been given, or whether the terms have changed since the club's relegation.
 
-Spanish press reported that Espanyol's shareholders were told at their December meeting that the two clubs are "two different projects".<sup class="cite"><a href="#source-11">11</a></sup> On the documents, Burnley's parent company has guaranteed a loan to the company that owns the group's Spanish business.
+Spanish press reported that Espanyol's shareholders were told at their December meeting that the two clubs are "two different projects".<sup class="cite"><a href="#source-11">11</a></sup> On the documents, Burnley's parent company is a guarantor of a loan to the Luxembourg company that was registered as owner of that Spanish company.
 
-I have found little published evidence of what Burnley gets in return, beyond some player loans between the two clubs.<sup class="cite"><a href="#source-12">12</a></sup><sup class="cite"><a href="#source-13">13</a></sup> That is a gap in what is public. It does not show there is no benefit.
+I have found little published evidence of what Burnley gets in return. I found two players loaned by Burnley to Espanyol and [one signed by Burnley from Espanyol](https://www.burnleyfootballclub.com/media-article/clarets-secure-castell-signing).<sup class="cite"><a href="#source-12">12</a></sup><sup class="cite"><a href="#source-13">13</a></sup> That is a gap in what is public. It does not show there is no benefit.
 
 ## The embargo
 
-The EFL imposed a registration embargo, a restriction on registering players, on 3 November 2026 because the parent company's accounts were overdue. An independent panel upheld it on 18 December. It was lifted once the accounts were submitted.<sup class="cite"><a href="#source-14">14</a></sup><sup class="cite"><a href="#source-15">15</a></sup>
+The EFL imposed a registration embargo, a restriction on registering players, on 3 November 2026 because the parent company's accounts were overdue. An independent panel upheld it on 18 December. It was lifted on 23 December, after the EFL had evidence that the 2025 accounts had been submitted.<sup class="cite"><a href="#source-14">14</a></sup><sup class="cite"><a href="#source-15">15</a></sup>
 
 A club statement on 21 December said the accounts "should have been filed on time". It also said the accounts of the club and of Burnley FC Holdings were up to date and had been filed on time.<sup class="cite"><a href="#source-16">16</a></sup>
 
@@ -167,7 +170,7 @@ A club statement on 21 December said the accounts "should have been filed on tim
 
 **The filing dates.** Velocity Capital was set up in March 2023 and took over the stake that October. Its first accounts were due on 24 December 2024. They arrived on 3 December 2026. A second set, for the year to 31 March 2025, was received on 22 December and registered on 31 December 2026. That second set is the one described here.<sup class="cite"><a href="#source-3">3</a></sup><sup class="cite"><a href="#source-1">1</a></sup> The Pyramid has already analysed the first set in detail.<sup class="cite"><a href="#source-17">17</a></sup>
 
-On 21 December the company also extended its next accounting period, from 31 March 2026 to 31 July 2026. Companies are allowed to do this, and the new date matches the year end of the club's holding company.<sup class="cite"><a href="#source-18">18</a></sup>
+On 21 December the company also extended its next accounting period, from 31 March 2026 to 31 July 2026. Companies are allowed to do this, and the new date matches the year end of the club's holding company. The next accounts are due by 30 April 2027.<sup class="cite"><a href="#source-18">18</a></sup>
 
 <figure>
 <img src="/images/burnley-fc-accounts/timeline.svg" alt="Timeline of dated events from the UK company being set up on 24 March 2023 to a loan falling due in August 2027." width="600" height="960" loading="lazy" />
@@ -187,7 +190,7 @@ On 21 December the company also extended its next accounting period, from 31 Mar
 
 **Rastar's right to match.** The same announcement gives Rastar a right to match any offer if the Jersey company sells all or part of its Burnley stake at or below 80% of a value of £219.4m.<sup class="cite"><a href="#source-10">10</a></sup>
 
-**What the panel said.** The panel's written decision is public. It records the club's explanation: the delay "arose from technical and complex accounting matters" being dealt with by the company's auditors and advisers. It also records the club's argument that the parent company was outside its "football group" and was not its to control. The panel rejected that. It said the parent has three directors, all of whom sit on the club's board, and that the two companies have "essentially, the same controlling minds".<sup class="cite"><a href="#source-15">15</a></sup>
+**What the panel said.** The panel's written decision is public. It records the club's explanation: the delay "arose from technical and complex accounting matters" being dealt with by the company's auditors and advisers. It also records the club's argument that the parent company was outside its "football group" and was not its to control. The panel rejected that. It said the parent has three directors, all of whom sit on the club's board, and that the two companies have "essentially, the same controlling minds". It accepted that the club "may technically not be able to" direct the parent company.<sup class="cite"><a href="#source-15">15</a></sup>
 
 **Two more questions.**
 
@@ -208,4 +211,4 @@ Downloads from the Companies House website have been down since 30 December, so 
 - [Luxembourg public record: incorporation of the borrower](https://gd.lu/resa/d87t0d) and [capital increase of 23 October 2025](https://gd.lu/resa/frMrr1)
 - [Rastar Group announcement 2025-030, 15 July 2025 (in Chinese)](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300043&id=11239758)
 
-The first four are public records filed at Companies House under company number 14755517.
+The first four are public records filed at Companies House under company number 14755517. Signatures are blacked out in the two sets of accounts; nothing else has been changed.
