@@ -57,6 +57,11 @@ featured: false
 draft: false
 ---
 
+<figure>
+<img src="/images/share/burnley-fc-shares-security-for-a-loan.png" alt="Turf Moor and Espanyol's stadium side by side, with the words: the shares that control Burnley FC are security for someone else's loan." width="1200" height="630" />
+<figcaption>Photographs: Turf Moor by Colin Smith (CC BY-SA 2.0) and RCDE Stadium by Elemaki (CC BY 3.0), via Wikimedia Commons, cropped and tinted. Club badges are the clubs' trade marks.</figcaption>
+</figure>
+
 The late accounts that caused Burnley FC's transfer embargo have now been filed, and the embargo has been lifted. This is what the latest set shows, and what it does not mention.<sup class="cite"><a href="#source-1">1</a></sup>
 
 The company that owns 82.7% of Burnley FC's holding company has put those shares up as security for a loan. The borrower is a Luxembourg company in the same ownership group. If the loan goes into default and the lenders' agent becomes entitled to act, the deed lets it fill in a new owner's name on a share transfer form the company had to sign in advance. I have seen nothing that says the loan is in default. The deed says it must follow the applicable football league rules.<sup class="cite"><a href="#source-2">2</a></sup>
